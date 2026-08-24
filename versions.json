@@ -1,27 +1,27 @@
 {
   "windows": {
-    "version": "1.2.0",
-    "build": 140,
-    "url": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-Setup-1.2.0-140.exe"
+    "version": "2.0.1",
+    "build": 149,
+    "url": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-Setup-2.0.1-149.exe"
   },
   "linux": {
-    "version": "1.2.0",
-    "build": 140,
-    "deb_x64": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-1.2.0-140-amd64.deb",
-    "deb_arm64": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-1.2.0-140-arm64.deb",
-    "rpm_x64": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-1.2.0-140.x86_64.rpm",
-    "rpm_arm64": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-1.2.0-140.aarch64.rpm"
+    "version": "2.0.1",
+    "build": 149,
+    "deb_x64": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-2.0.1-149-amd64.deb",
+    "deb_arm64": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-2.0.1-149-arm64.deb",
+    "rpm_x64": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-2.0.1-149.x86_64.rpm",
+    "rpm_arm64": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-2.0.1-149.aarch64.rpm"
   },
   "android": {
-    "version": "1.2",
-    "build": 257,
+    "version": "2.0.1",
+    "build": 294,
     "play_build": 257,
     "url": "https://play.google.com/store/apps/details?id=com.smartvpnru.app",
-    "apk_url": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-257.apk"
+    "apk_url": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-2.0.1-294.apk"
   },
   "ios": {
-    "version": "1.2.1",
-    "build": 210,
+    "version": "1.2.2",
+    "build": 221,
     "url": "https://apps.apple.com/ru/app/smproxy/id6783880283"
   },
   "macos": {
