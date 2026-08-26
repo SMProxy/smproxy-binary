@@ -14,10 +14,10 @@
   },
   "android": {
     "version": "2.0.2",
-    "build": 332,
-    "play_build": 257,
+    "build": 333,
+    "play_build": 324,
     "url": "https://play.google.com/store/apps/details?id=com.smartvpnru.app",
-    "apk_url": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-2.0.2-332.apk"
+    "apk_url": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-2.0.2-333.apk"
   },
   "ios": {
     "version": "1.2.2",
