@@ -1,6 +1,6 @@
 # SMProxy App
 
-**A fast and simple VPN client for VLESS, Reality, VMess, Trojan, Shadowsocks and WireGuard — on every device you own.**
+**A fast and simple VPN client for VLESS, Reality, VMess, Trojan, Shadowsocks, WireGuard and AmneziaWG — on every device you own.**
 
 ### 🌐 Website — **https://smproxy.com**
 
@@ -10,16 +10,20 @@ No subscriptions to buy, no in-app purchases, no accounts.
 
 ## Protocols
 
-**VLESS** · **Reality** · **VMess** · **Trojan** · **Shadowsocks** · **WireGuard** — broad protocol support on a single Xray core.
+**VLESS** · **Reality** · **VMess** · **Trojan** · **Shadowsocks** · **WireGuard** · **AmneziaWG** — broad protocol support on a single Xray core.
+
+**AmneziaWG** is WireGuard with obfuscation: the same speed and simplicity, but the traffic is much harder to fingerprint — useful where plain WireGuard is recognised and blocked. Add a server by `wireguard://` link, QR code or config file; obfuscation parameters come from your provider.
 
 ## Features
 
 - **All platforms** — iPhone, iPad, Mac, Apple TV, Android, Android TV, Windows and Linux, with a native interface on each
 - **Easy import** — add configs by link, QR code or manually; subscriptions refresh automatically
 - **Split routing** — send only what you choose through the tunnel, by domain, IP or CIDR (with geoip/geosite rules), and per-app on Android
+- **Censorship bypass** — AmneziaWG obfuscation, TLS fragmentation and noise packets, so a connection isn't recognised by its signature
 - **No added overhead** — the app doesn't slow down the connection your server provides
 - **Traffic statistics and per-server ping**, so you can pick the fastest node
 - **Phone-to-TV pairing** — keyboard-free setup on the big screen
+- **Built-in help that works offline** — searchable answers for problems and settings, available exactly when the tunnel is down
 - **Light / dark themes**, English and Russian
 
 ## Privacy
