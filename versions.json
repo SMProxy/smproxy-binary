@@ -28,5 +28,10 @@
     "version": "1.2.9",
     "build": 225,
     "url": "https://apps.apple.com/ru/app/smproxy/id6783880283?mt=12"
+  },
+  "tvos": {
+    "version": "2.0.1",
+    "build": 253,
+    "url": "https://apps.apple.com/ru/app/smproxy/id6783880283"
   }
 }
