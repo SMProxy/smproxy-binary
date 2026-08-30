@@ -2,7 +2,7 @@
 
 **A fast and simple VPN client for VLESS, Reality, VMess, Trojan, Shadowsocks, WireGuard and AmneziaWG — on every device you own.**
 
-### 🌐 Website — **https://smproxy.com**
+### 🌐 Website — **https://smproxy.io**
 
 SMProxy App is a client, the way a mail app is a client. It ships **no servers of its own** and has no built-in connection: you import a configuration from your own provider — by subscription link, QR code or manually — pick a server and connect in one tap. Connections are handled by the **Xray** core.
 
@@ -58,7 +58,7 @@ Every build lives on the [**Releases**](https://github.com/SMProxy/smproxy-binar
 2. Add it to the app — paste the link, scan the QR code or enter it manually.
 3. Choose a server and connect.
 
-Setup guides and FAQ: [smproxy.com](https://smproxy.com)
+Setup guides and FAQ: [smproxy.io](https://smproxy.io)
 
 ## Support the project
 
@@ -77,9 +77,9 @@ SMProxy App is free, has no ads and no in-app purchases. If it is useful to you,
 
 ## Support
 
-- Website — [smproxy.com](https://smproxy.com)
+- Website — [smproxy.io](https://smproxy.io)
 - Issues with a build — [open an issue](https://github.com/SMProxy/smproxy-binary/issues)
 
 ---
 
-© RB Media FZC LLC · [smproxy.com](https://smproxy.com)
+© RB Media FZC LLC · [smproxy.io](https://smproxy.io)
