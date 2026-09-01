@@ -20,8 +20,8 @@
     "apk_url": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-2.0.2-408.apk"
   },
   "ios": {
-    "version": "2.0.1",
-    "build": 252,
+    "version": "2.0.3",
+    "build": 278,
     "url": "https://apps.apple.com/ru/app/smproxy/id6783880283"
   },
   "macos": {
