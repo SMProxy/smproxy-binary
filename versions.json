@@ -1,23 +1,23 @@
 {
   "windows": {
     "version": "2.0.2",
-    "build": 196,
-    "url": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-Setup-2.0.2-196.exe"
+    "build": 197,
+    "url": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-Setup-2.0.2-197.exe"
   },
   "linux": {
     "version": "2.0.2",
-    "build": 196,
-    "deb_x64": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-2.0.2-196-amd64.deb",
-    "deb_arm64": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-2.0.2-196-arm64.deb",
-    "rpm_x64": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-2.0.2-196.x86_64.rpm",
-    "rpm_arm64": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-2.0.2-196.aarch64.rpm"
+    "build": 197,
+    "deb_x64": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-2.0.2-197-amd64.deb",
+    "deb_arm64": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-2.0.2-197-arm64.deb",
+    "rpm_x64": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-2.0.2-197.x86_64.rpm",
+    "rpm_arm64": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-2.0.2-197.aarch64.rpm"
   },
   "android": {
     "version": "2.0.5",
-    "build": 418,
+    "build": 419,
     "play_build": 410,
     "url": "https://play.google.com/store/apps/details?id=com.smartvpnru.app",
-    "apk_url": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-2.0.5-418.apk"
+    "apk_url": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-2.0.5-419.apk"
   },
   "ios": {
     "version": "2.0.6",
