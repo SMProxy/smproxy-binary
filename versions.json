@@ -15,23 +15,23 @@
   "android": {
     "version": "2.0.5",
     "build": 428,
-    "play_build": 425,
+    "play_build": 428,
     "url": "https://play.google.com/store/apps/details?id=com.smartvpnru.app",
     "apk_url": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-2.0.5-428.apk"
   },
   "ios": {
-    "version": "2.0.9",
-    "build": 314,
+    "version": "2.0.10",
+    "build": 315,
     "url": "https://apps.apple.com/ru/app/smproxy/id6783880283"
   },
   "macos": {
-    "version": "2.0.9",
-    "build": 314,
+    "version": "2.0.10",
+    "build": 315,
     "url": "https://apps.apple.com/ru/app/smproxy/id6783880283?mt=12"
   },
   "tvos": {
-    "version": "2.0.9",
-    "build": 314,
+    "version": "2.0.10",
+    "build": 315,
     "url": "https://apps.apple.com/ru/app/smproxy/id6783880283"
   }
 }
