@@ -1,5 +1,7 @@
 # SMProxy App
 
+> **This is the primary home of SMProxy builds.** Downloads below and `versions.json` point here. A copy is mirrored to [github.com/SMProxy/smproxy-binary](https://github.com/SMProxy/smproxy-binary), which may be unreachable in some regions.
+
 **A fast and simple VPN client for VLESS, Reality, VMess, Trojan, Shadowsocks, WireGuard and AmneziaWG — on every device you own.**
 
 ### 🌐 Website — **https://smproxy.io**
@@ -38,10 +40,10 @@ No subscriptions to buy, no in-app purchases, no accounts.
 |----------|----------|
 | iOS · iPadOS · macOS · Apple TV | [**App Store**](https://apps.apple.com/ru/app/smproxy/id6783880283) |
 | Android · Android TV | [**Google Play**](https://play.google.com/store/apps/details?id=com.smartvpnru.app) |
-| Android APK (sideload, incl. Android TV) | [SMProxy.apk](https://github.com/SMProxy/smproxy-binary/releases/latest/download/SMProxy.apk) |
-| Windows 10 & 11 · x64 | [SMProxy-Setup.exe](https://github.com/SMProxy/smproxy-binary/releases/latest/download/SMProxy-Setup.exe) |
-| Linux · Debian/Ubuntu | [.deb (x86_64)](https://github.com/SMProxy/smproxy-binary/releases/latest/download/SMProxy-amd64.deb) · [.deb (ARM64)](https://github.com/SMProxy/smproxy-binary/releases/latest/download/SMProxy-arm64.deb) |
-| Linux · Fedora/RHEL | [.rpm (x86_64)](https://github.com/SMProxy/smproxy-binary/releases/latest/download/SMProxy-x86_64.rpm) · [.rpm (ARM64)](https://github.com/SMProxy/smproxy-binary/releases/latest/download/SMProxy-aarch64.rpm) |
+| Android APK (sideload, incl. Android TV) | [SMProxy.apk](https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy.apk) |
+| Windows 10 & 11 · x64 | [SMProxy-Setup.exe](https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-Setup.exe) |
+| Linux · Debian/Ubuntu | [.deb (x86_64)](https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-amd64.deb) · [.deb (ARM64)](https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-arm64.deb) |
+| Linux · Fedora/RHEL | [.rpm (x86_64)](https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-x86_64.rpm) · [.rpm (ARM64)](https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-aarch64.rpm) |
 
 Install on Linux from the terminal:
 
@@ -50,7 +52,7 @@ sudo dpkg -i ./SMProxy-amd64.deb    # Debian / Ubuntu, x86_64
 sudo rpm -U ./SMProxy-x86_64.rpm    # Fedora / RHEL, x86_64
 ```
 
-Every build lives on the [**Releases**](https://github.com/SMProxy/smproxy-binary/releases/latest) page, with checksums in `SHA256SUMS.txt` and current version numbers in `versions.json`.
+Checksums live in [`SHA256SUMS.txt`](https://gitlab.com/smproxy/smproxy-binary/-/raw/main/SHA256SUMS.txt) and current version numbers in [`versions.json`](https://gitlab.com/smproxy/smproxy-binary/-/raw/main/versions.json). A mirrored copy of each release is also pushed to [GitHub Releases](https://github.com/SMProxy/smproxy-binary/releases/latest).
 
 ## Getting started
 
@@ -78,7 +80,7 @@ SMProxy App is free, has no ads and no in-app purchases. If it is useful to you,
 ## Support
 
 - Website — [smproxy.io](https://smproxy.io)
-- Issues with a build — [open an issue](https://github.com/SMProxy/smproxy-binary/issues)
+- Issues with a build — [open an issue](https://gitlab.com/smproxy/smproxy-binary/-/issues)
 
 ---
 
