@@ -59,10 +59,15 @@ Checksums live in [`SHA256SUMS.txt`](https://gitlab.com/smproxy/smproxy-binary/-
 
 ## Changelog
 
-**Current builds:** Android 2.0.5 (447) · Windows / Linux 2.0.2 (216) · iOS / macOS / tvOS — App Store (2.0.14 in TestFlight)
+**Current builds:** Android 2.0.5 (452) · Windows / Linux 2.0.2 (221) · iOS / macOS / tvOS — App Store (2.0.14 in TestFlight)
 
-### 2.0.5 — Android 447 · 2.0.2 — Windows/Linux 216 (September 22)
+### 2.0.5 — Android 452 · 2.0.2 — Windows/Linux 221 (September 23)
 - WireGuard servers are labelled by config content: "WireGuard" or "AmneziaWG" with its version (1.0 / 1.5 / 2.0 / 3.0 / 3.1).
+- Ping checks only what you asked for: the subscription whose button you pressed, or a single server from its "…" menu.
+- Adding a single server by link with your own name keeps that name; two active subscriptions no longer re-send each other's notifications.
+- A subscription URL that returns a plain WireGuard/AmneziaWG .conf is imported and shown under "My servers".
+- Empty screen: an "Ask the assistant" card — the built-in help answers even when you are offline.
+- Windows/Linux: "Connected to …" and a green pause button when connected; help window and DoH pre-resolution fixed; AmneziaWG-capable core for ping and proxy-only mode; the tunnel adapter no longer gets an IPv6 gateway when the server has no IPv6; ICMP ping goes through WireGuard for real; QR from an image file in the add dialog.
 - Adding a single server by link with your own name: the name you typed is now the server's name.
 - Two active subscriptions: one provider's check-in no longer re-sends the other provider's notifications; the inbox shows both.
 - Windows/Linux: Help button and DoH pre-resolution of server addresses work again (both crashed silently); the "…" menu of single servers is no longer clipped.
