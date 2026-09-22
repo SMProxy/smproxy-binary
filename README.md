@@ -36,6 +36,8 @@ No subscriptions to buy, no in-app purchases, no accounts.
 
 ## Download
 
+**Full list of release files (all builds, sizes, checksums): https://gitlab.com/smproxy/smproxy-binary/-/packages/68033650**
+
 | Platform | Download |
 |----------|----------|
 | iOS · iPadOS · macOS · Apple TV | [**App Store**](https://apps.apple.com/ru/app/smproxy/id6783880283) |
@@ -44,6 +46,7 @@ No subscriptions to buy, no in-app purchases, no accounts.
 | Windows 10 & 11 · x64 | [SMProxy-Setup.exe](https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-Setup.exe) |
 | Linux · Debian/Ubuntu | [.deb (x86_64)](https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-amd64.deb) · [.deb (ARM64)](https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-arm64.deb) |
 | Linux · Fedora/RHEL | [.rpm (x86_64)](https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-x86_64.rpm) · [.rpm (ARM64)](https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-aarch64.rpm) |
+| **All files of the release** — versioned builds, `latest` aliases, sizes, SHA-256 | [**Package Registry →**](https://gitlab.com/smproxy/smproxy-binary/-/packages/68033650) |
 
 Install on Linux from the terminal:
 
@@ -51,8 +54,6 @@ Install on Linux from the terminal:
 sudo dpkg -i ./SMProxy-amd64.deb    # Debian / Ubuntu, x86_64
 sudo rpm -U ./SMProxy-x86_64.rpm    # Fedora / RHEL, x86_64
 ```
-
-Every file of the current release — versioned builds, the `latest` aliases above, sizes and SHA-256 — is listed in the [Package Registry](https://gitlab.com/smproxy/smproxy-binary/-/packages/68033650).
 
 Checksums live in [`SHA256SUMS.txt`](https://gitlab.com/smproxy/smproxy-binary/-/raw/main/SHA256SUMS.txt) and current version numbers in [`versions.json`](https://gitlab.com/smproxy/smproxy-binary/-/raw/main/versions.json). A mirrored copy of each release is also pushed to [GitHub Releases](https://github.com/SMProxy/smproxy-binary/releases/latest).
 
