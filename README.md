@@ -52,6 +52,8 @@ sudo dpkg -i ./SMProxy-amd64.deb    # Debian / Ubuntu, x86_64
 sudo rpm -U ./SMProxy-x86_64.rpm    # Fedora / RHEL, x86_64
 ```
 
+Every file of the current release — versioned builds, the `latest` aliases above, sizes and SHA-256 — is listed in the [Package Registry](https://gitlab.com/smproxy/smproxy-binary/-/packages/68033650).
+
 Checksums live in [`SHA256SUMS.txt`](https://gitlab.com/smproxy/smproxy-binary/-/raw/main/SHA256SUMS.txt) and current version numbers in [`versions.json`](https://gitlab.com/smproxy/smproxy-binary/-/raw/main/versions.json). A mirrored copy of each release is also pushed to [GitHub Releases](https://github.com/SMProxy/smproxy-binary/releases/latest).
 
 ## Getting started
