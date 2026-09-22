@@ -57,6 +57,60 @@ sudo rpm -U ./SMProxy-x86_64.rpm    # Fedora / RHEL, x86_64
 
 Checksums live in [`SHA256SUMS.txt`](https://gitlab.com/smproxy/smproxy-binary/-/raw/main/SHA256SUMS.txt) and current version numbers in [`versions.json`](https://gitlab.com/smproxy/smproxy-binary/-/raw/main/versions.json). A mirrored copy of each release is also pushed to [GitHub Releases](https://github.com/SMProxy/smproxy-binary/releases/latest).
 
+## Changelog
+
+**Current builds:** Android 2.0.5 (447) · Windows / Linux 2.0.2 (216) · iOS / macOS / tvOS — App Store (2.0.14 in TestFlight)
+
+### 2.0.5 — Android 447 · 2.0.2 — Windows/Linux 216 (September 22)
+- WireGuard servers are labelled by config content: "WireGuard" or "AmneziaWG" with its version (1.0 / 1.5 / 2.0 / 3.0 / 3.1).
+- Adding a single server by link with your own name: the name you typed is now the server's name.
+- Two active subscriptions: one provider's check-in no longer re-sends the other provider's notifications; the inbox shows both.
+- Windows/Linux: Help button and DoH pre-resolution of server addresses work again (both crashed silently); the "…" menu of single servers is no longer clipped.
+- Windows/Linux: WireGuard server without IPv6 on a machine with IPv6 — browsers no longer fail with "secure connection error"; DNS returns IPv4 only for such a server, nothing bypasses the tunnel.
+
+
+### 2.0.2 — Android 328, Windows/Linux 158 (August 26)
+
+- Moved to **smproxy.io** as the main domain. The old smproxy.com stays as a fallback, so
+  nothing breaks for anyone who hasn't updated yet.
+
+### 2.0.2 — Android 327, Windows/Linux 157 (August 26)
+
+- **Share a subscription link** — copy it or send it to another app straight from the
+  subscription menu. Hidden subscriptions (encrypted links, or when the provider asked to
+  hide the URL) don't offer it, since their address is deliberately not shown.
+- Apple TV now shows an update banner when a newer version is on the App Store — it had
+  none before.
+
+### 2.0.2 — Android 326, Windows/Linux 156 (August 26)
+
+- **Built-in Help that works without internet.** Search across common problems and every
+  setting, right inside the app — because the moment you need help is usually the moment
+  the tunnel is down and no website will load. The page ships with the app and quietly
+  refreshes itself from the site, so answers stay current without a new build.
+- Help is reachable from the toolbar next to Settings, from Settings itself, and — on
+  Android — from the connection log and the empty screen.
+- Default DNS resolver changed to **dnsforge.de** instead of Quad9. The previous one stopped answering our client, which made connecting wait on a reply that never came.
+- New **"Fallback DoH resolvers"** setting — if the provider's resolver doesn't answer, the address is looked up through a built-in list. Off by default.
+- Fixed downloading a routing profile by link: the downloaded profile was not being applied.
+- Android: faster connection — service requests no longer wait on a tunnel that isn't up yet.
+- Android: fixed a false "update available" prompt offering an older build.
+- More detailed log entries: which resolver returned the address, which path the request took, and why a profile failed to update.
+
+### 2.0.1 — Android 316, Windows/Linux 153 (August 25)
+
+- **AmneziaWG support** — WireGuard with obfuscation that hides your traffic from blocking. Add servers by link, QR code or config file.
+- **Routing profiles**: a single profile sets the whole rule set — what goes direct, what goes through the tunnel, what gets blocked. A profile can be assigned to an individual subscription, imported by link or QR code, and deleted.
+- All DNS settings in one place: leak protection, DNS-over-HTTPS and server address lookup.
+- Noise packets and TLS fragmentation — ways around signature-based blocking.
+- Custom server order in the list, set by your subscription provider.
+- Exclusions now always take priority over profile rules: an address you add by hand goes exactly where you sent it.
+- A clear message when a profile is missing the data it needs, with the option to connect without routing.
+- "View config" now shows settings in readable form.
+- A dedicated tab with the connection log — helps when something doesn't work.
+- More reliable WireGuard connections: fixed failures on disconnect.
+- Updated connection core.
+
 ## Getting started
 
 1. Get a configuration from your provider (subscription link, QR code or config file).
