@@ -1,16 +1,16 @@
 {
   "windows": {
     "version": "2.0.2",
-    "build": 221,
-    "url": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-Setup-2.0.2-221.exe"
+    "build": 222,
+    "url": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-Setup-2.0.2-222.exe"
   },
   "linux": {
     "version": "2.0.2",
-    "build": 221,
-    "deb_x64": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-2.0.2-221-amd64.deb",
-    "deb_arm64": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-2.0.2-221-arm64.deb",
-    "rpm_x64": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-2.0.2-221.x86_64.rpm",
-    "rpm_arm64": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-2.0.2-221.aarch64.rpm"
+    "build": 222,
+    "deb_x64": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-2.0.2-222-amd64.deb",
+    "deb_arm64": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-2.0.2-222-arm64.deb",
+    "rpm_x64": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-2.0.2-222.x86_64.rpm",
+    "rpm_arm64": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-2.0.2-222.aarch64.rpm"
   },
   "android": {
     "version": "2.0.5",
