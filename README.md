@@ -61,6 +61,14 @@ Checksums live in [`SHA256SUMS.txt`](https://gitlab.com/smproxy/smproxy-binary/-
 
 ## Latest changes
 
+### 2026-11-19 — Launch window and Settings navigation
+
+Windows 2.0.2 (320–321)
+
+- Fixed the app window opening on launch and preserved Settings scroll position when returning from subpages.
+
+Documentation: [Settings](https://docs.smproxy.io/en/settings/).
+
 ### 2026-11-19 — Connection fixes and diagnostics
 
 Apple 3.0.37 (432) · Android 3.0.1 (566) · Windows/Linux 2.0.2 (319)
@@ -95,13 +103,6 @@ Apple 3.0.33–3.0.34 (419–420) · Android 3.0.1 (554) · Windows/Linux 2.0.2 
 
 Documentation: [Subscriptions](https://docs.smproxy.io/en/settings/subscriptions/).
 
-### 2026-11-17 — Windows / Android
-
-Android 3.0.1 (552) · Windows/Linux 2.0.2 (305)
-
-- Fixed chain and automatic selection save buttons on Android. Added automatic import from a file beside the Windows installer or app.
-
-Documentation: [Android](https://docs.smproxy.io/en/settings/subscriptions/) · [Windows](https://docs.smproxy.io/en/settings/subscriptions/#windows-companion-import).
 
 ## Getting started
 
