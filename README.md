@@ -61,6 +61,14 @@ Checksums live in [`SHA256SUMS.txt`](https://gitlab.com/smproxy/smproxy-binary/-
 
 ## Latest changes
 
+### 2026-11-19 — Network recovery
+
+Windows/Linux 2.0.2 (322)
+
+- Fixed VPN behavior when the network adapter disconnects and reconnects.
+
+Documentation: [VPN settings](https://docs.smproxy.io/en/settings/).
+
 ### 2026-11-19 — Launch window and Settings navigation
 
 Windows 2.0.2 (320–321)
@@ -94,14 +102,6 @@ Android 3.0.1 (555–556)
 - Added optional VPN access restrictions for unselected apps. Enable them in the selected-apps-only VPN mode.
 
 Documentation: [Split routing](https://docs.smproxy.io/en/settings/split-routing/).
-
-### 2026-11-18 — Connection status after server selection
-
-Apple 3.0.33–3.0.34 (419–420) · Android 3.0.1 (554) · Windows/Linux 2.0.2 (307–309)
-
-- Selecting a server now opens Home with the connection status.
-
-Documentation: [Subscriptions](https://docs.smproxy.io/en/settings/subscriptions/).
 
 
 ## Getting started
