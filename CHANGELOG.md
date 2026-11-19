@@ -4,6 +4,14 @@
 
 Release history across Apple, Android, Windows and Linux. Apple TestFlight availability and App Store production releases are separate; current published download metadata is in [versions.json](versions.json).
 
+## 2026-11-19 — Network recovery
+
+Windows/Linux 2.0.2 (322)
+
+- Fixed VPN behavior when the network adapter disconnects and reconnects.
+
+Documentation: [VPN settings](https://docs.smproxy.io/en/settings/).
+
 ## 2026-11-19 — Launch window and Settings navigation
 
 Windows 2.0.2 (320–321)
