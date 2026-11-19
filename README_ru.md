@@ -60,6 +60,14 @@ sudo rpm -U ./SMProxy-x86_64.rpm    # Fedora / RHEL, x86_64
 
 ## Последние изменения
 
+### 2026-11-19 — Окно запуска и возврат в настройки
+
+Windows 2.0.2 (320–321)
+
+- Исправлены открытие окна при запуске и сохранение прокрутки настроек при возврате из подразделов.
+
+Документация: [Настройки](https://docs.smproxy.io/settings/).
+
 ### 2026-11-19 — Исправления подключений и диагностика
 
 Apple 3.0.37 (432) · Android 3.0.1 (566) · Windows/Linux 2.0.2 (319)
@@ -94,13 +102,6 @@ Apple 3.0.33–3.0.34 (419–420) · Android 3.0.1 (554) · Windows/Linux 2.0.2 
 
 Документация: [Подписки](https://docs.smproxy.io/settings/subscriptions/).
 
-### 2026-11-17 — Windows / Android
-
-Android 3.0.1 (552) · Windows/Linux 2.0.2 (305)
-
-- Исправлено отображение кнопок сохранения цепочек и автовыбора на Android. В Windows добавлен автоматический импорт из файла рядом с установщиком или приложением.
-
-Документация: [Android](https://docs.smproxy.io/settings/subscriptions/) · [Windows](https://docs.smproxy.io/settings/subscriptions/#windows-companion-import).
 
 ## Начало работы
 
