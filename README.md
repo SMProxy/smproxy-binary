@@ -61,6 +61,14 @@ Checksums live in [`SHA256SUMS.txt`](https://gitlab.com/smproxy/smproxy-binary/-
 
 ## Latest changes
 
+### 2026-11-20 — Configuration import errors
+
+Windows 2.0.2 (324)
+
+- Fixed error messages when importing local configurations and individual server links.
+
+Documentation: [Settings](https://docs.smproxy.io/en/settings/).
+
 ### 2026-11-20 — AmneziaWG connections and Windows responsiveness
 
 Windows 2.0.2 (323)
@@ -94,14 +102,6 @@ Apple 3.0.37 (432) · Android 3.0.1 (566) · Windows/Linux 2.0.2 (319)
 On tvOS, share errors using a QR code.
 
 Documentation: [Connection and errors](https://docs.smproxy.io/en/settings/connection/).
-
-### 2026-11-18 — AnyTLS and core update
-
-Apple 3.0.35 (421–430) · Android 3.0.1 (557–565) · Windows/Linux 2.0.2 (310–318)
-
-- Added AnyTLS support, including plain, encrypted, and Base64 links. Updated the Xray core to 26.11.9.
-
-Documentation: [AnyTLS, JSON, Base64 and encrypted links](https://docs.smproxy.io/en/dev-docs/link-formats/).
 
 
 ## Getting started
