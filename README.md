@@ -61,6 +61,14 @@ Checksums live in [`SHA256SUMS.txt`](https://gitlab.com/smproxy/smproxy-binary/-
 
 ## Latest changes
 
+### 2026-11-20 — Download reliability
+
+Android 3.0.1 (569–570) · Windows/Linux 2.0.2 (326) · Apple 3.0.39 (436, TestFlight)
+
+- Improved subscription, geo database and routing profile downloads and update checks. Added safeguards against freezes on network errors and duplicate concurrent requests.
+
+Documentation: [Settings](https://docs.smproxy.io/en/settings/).
+
 ### 2026-11-20 — Configuration import errors
 
 Windows 2.0.2 (324)
@@ -92,16 +100,6 @@ Windows 2.0.2 (320–321)
 - Fixed the app window opening on launch and preserved Settings scroll position when returning from subpages.
 
 Documentation: [Settings](https://docs.smproxy.io/en/settings/).
-
-### 2026-11-19 — Connection fixes and diagnostics
-
-Apple 3.0.37 (432) · Android 3.0.1 (566) · Windows/Linux 2.0.2 (319)
-
-- Fixed Hysteria 2 port hopping and QUIC connections through low-MTU VPNs. Connection errors now remain visible and can be copied.
-
-On tvOS, share errors using a QR code.
-
-Documentation: [Connection and errors](https://docs.smproxy.io/en/settings/connection/).
 
 
 ## Getting started

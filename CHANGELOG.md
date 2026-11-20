@@ -4,6 +4,14 @@
 
 Release history across Apple, Android, Windows and Linux. Apple TestFlight availability and App Store production releases are separate; current published download metadata is in [versions.json](versions.json).
 
+## 2026-11-20 — Download reliability
+
+Android 3.0.1 (569–570) · Windows/Linux 2.0.2 (326) · Apple 3.0.39 (436, TestFlight)
+
+- Improved subscription, geo database and routing profile downloads and update checks. Added safeguards against freezes on network errors and duplicate concurrent requests.
+
+Documentation: [Settings](https://docs.smproxy.io/en/settings/).
+
 ## 2026-11-20 — Configuration import errors
 
 Windows 2.0.2 (324)
