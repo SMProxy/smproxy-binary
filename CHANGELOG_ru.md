@@ -4,6 +4,14 @@
 
 История релизов Apple, Android, Windows и Linux. Доступность в TestFlight и публикация в App Store учитываются отдельно; текущие версии файлов для скачивания указаны в [versions.json](versions.json).
 
+## 2026-11-20 — Подключение AmneziaWG и отзывчивость Windows
+
+Windows 2.0.2 (323)
+
+- Исправлено подключение WireGuard/AmneziaWG и зависание интерфейса при ошибках подключения.
+
+Документация: [Настройки](https://docs.smproxy.io/settings/).
+
 ## 2026-11-19 — Восстановление сети
 
 Windows/Linux 2.0.2 (322)
