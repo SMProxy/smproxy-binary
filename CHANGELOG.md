@@ -4,6 +4,14 @@
 
 Release history across Apple, Android, Windows and Linux. Apple TestFlight availability and App Store production releases are separate; current published download metadata is in [versions.json](versions.json).
 
+## 2026-11-20 — Configuration import errors
+
+Windows 2.0.2 (324)
+
+- Fixed error messages when importing local configurations and individual server links.
+
+Documentation: [Settings](https://docs.smproxy.io/en/settings/).
+
 ## 2026-11-20 — AmneziaWG connections and Windows responsiveness
 
 Windows 2.0.2 (323)
