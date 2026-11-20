@@ -1,8 +1,8 @@
 {
   "windows": {
     "version": "2.0.2",
-    "build": 323,
-    "url": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-Setup-2.0.2-323.exe"
+    "build": 324,
+    "url": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-Setup-2.0.2-324.exe"
   },
   "linux": {
     "version": "2.0.2",
