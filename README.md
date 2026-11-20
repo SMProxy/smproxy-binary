@@ -61,6 +61,14 @@ Checksums live in [`SHA256SUMS.txt`](https://gitlab.com/smproxy/smproxy-binary/-
 
 ## Latest changes
 
+### 2026-11-20 — AmneziaWG connections and Windows responsiveness
+
+Windows 2.0.2 (323)
+
+- Fixed WireGuard/AmneziaWG connections and UI freezes when connecting fails.
+
+Documentation: [Settings](https://docs.smproxy.io/en/settings/).
+
 ### 2026-11-19 — Network recovery
 
 Windows/Linux 2.0.2 (322)
@@ -94,14 +102,6 @@ Apple 3.0.35 (421–430) · Android 3.0.1 (557–565) · Windows/Linux 2.0.2 (31
 - Added AnyTLS support, including plain, encrypted, and Base64 links. Updated the Xray core to 26.11.9.
 
 Documentation: [AnyTLS, JSON, Base64 and encrypted links](https://docs.smproxy.io/en/dev-docs/link-formats/).
-
-### 2026-11-18 — Optional app VPN access restrictions
-
-Android 3.0.1 (555–556)
-
-- Added optional VPN access restrictions for unselected apps. Enable them in the selected-apps-only VPN mode.
-
-Documentation: [Split routing](https://docs.smproxy.io/en/settings/split-routing/).
 
 
 ## Getting started
