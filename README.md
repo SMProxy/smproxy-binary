@@ -2,9 +2,9 @@
 
 **English** · [Русский](README_ru.md)
 
-> **This is the primary home of SMProxy builds.** Downloads below and `versions.json` point here. GitLab hosts current builds; the [GitHub mirror](https://github.com/SMProxy/smproxy-binary) is currently not updated.
+> **This is the primary home of SMProxy builds.** Downloads below and `versions.json` point here. GitLab hosts current builds; the [GitHub mirror](https://github.com/SMProxy/smproxy-binary) is updated alongside GitLab.
 
-**A fast and simple VPN client for VLESS, Reality, VMess, Trojan, Shadowsocks, WireGuard, AmneziaWG, Hysteria2, TUIC v5 and AnyTLS — on every device you own.**
+**A fast and simple VPN client for VLESS, Reality, VMess, Trojan, Shadowsocks, WireGuard, AmneziaWG, Hysteria2, TUIC v5, AnyTLS, NaiveProxy, Mieru, SOCKS and HTTP/HTTPS proxies — on every device you own.**
 
 ### 🌐 Website — **https://smproxy.io**
 
@@ -14,7 +14,7 @@ No subscriptions to buy, no in-app purchases, no accounts.
 
 ## Protocols
 
-**VLESS** · **Reality** · **VMess** · **Trojan** · **Shadowsocks** · **WireGuard** · **AmneziaWG** · **Hysteria2** · **TUIC v5** · **AnyTLS** — broad protocol support on a single Xray core.
+**VLESS** · **Reality** · **VMess** · **Trojan** · **Shadowsocks** · **WireGuard** · **AmneziaWG** · **Hysteria2** · **TUIC v5** · **AnyTLS** · **NaiveProxy** · **Mieru** · **SOCKS** · **HTTP/HTTPS** — broad protocol support on a single Xray core.
 
 **AmneziaWG** is WireGuard with obfuscation: the same speed and simplicity, but the traffic is much harder to fingerprint — useful where plain WireGuard is recognised and blocked. Add a server by `wireguard://` link, QR code or config file; obfuscation parameters come from your provider.
 
@@ -61,46 +61,46 @@ Checksums live in [`SHA256SUMS.txt`](https://gitlab.com/smproxy/smproxy-binary/-
 
 ## Latest changes
 
-### 2026-11-20 — Download reliability
+### 2026-12-06 — WireGuard and AmneziaWG now use a 25-second keepalive when none is specified in the configuration
 
-Android 3.0.1 (569–570) · Windows/Linux 2.0.2 (326) · Apple 3.0.39 (436, TestFlight)
+Windows/Linux 2.0.73 (425), Android 3.0.8 (654)
 
-- Improved subscription, geo database and routing profile downloads and update checks. Added safeguards against freezes on network errors and duplicate concurrent requests.
+- WireGuard and AmneziaWG now use a 25-second keepalive when none is specified in the configuration. Explicit values, including disabling keepalive, are preserved.
 
-Documentation: [Settings](https://docs.smproxy.io/en/settings/).
+Documentation: [Connection](https://docs.smproxy.io/en/settings/connection/).
 
-### 2026-11-20 — Configuration import errors
+### 2026-12-06 — Added experimental NaiveProxy, Mieru and HTTP/HTTPS proxy support, including QR codes and encrypted imports
 
-Windows 2.0.2 (324)
+Windows/Linux 2.0.72 (424), Android 3.0.7 (653)
 
-- Fixed error messages when importing local configurations and individual server links.
+- Added experimental NaiveProxy, Mieru and HTTP/HTTPS proxy support, including QR codes and encrypted imports.
+- The ‘Connected’ status now appears after verifying data transfer through the VPN. Added checking and server-unavailable states with retries. The tunnel and connection timer are preserved.
 
-Documentation: [Settings](https://docs.smproxy.io/en/settings/).
+Documentation: [Link formats](https://docs.smproxy.io/en/dev-docs/link-formats/).
 
-### 2026-11-20 — AmneziaWG connections and Windows responsiveness
+### 2026-12-04 — While the app is open, it checks the connected server and displays its latency
 
-Windows 2.0.2 (323)
+Apple 3.0.64–3.0.66 (498–500), Android 3.0.4 (647–649), Windows/Linux 2.0.67–2.0.69 (419–421)
 
-- Fixed WireGuard/AmneziaWG connections and UI freezes when connecting fails.
+- While the app is open, it checks the connected server and displays its latency. If the server does not respond, it shows ‘Server unavailable’. The check does not disconnect or restart the VPN.
 
-Documentation: [Settings](https://docs.smproxy.io/en/settings/).
+Documentation: [Connection](https://docs.smproxy.io/en/settings/connection/).
 
-### 2026-11-19 — Network recovery
+### 2026-12-04 — The app now launches after successful installation without a final setup screen
 
-Windows/Linux 2.0.2 (322)
+Windows 2.0.59–2.0.66 (411–418)
 
-- Fixed VPN behavior when the network adapter disconnects and reconnects.
+- The app now launches after successful installation without a final setup screen. Improved network preparation before connecting after an update.
 
-Documentation: [VPN settings](https://docs.smproxy.io/en/settings/).
+Documentation: [Updating the application](https://docs.smproxy.io/en/settings/).
 
-### 2026-11-19 — Launch window and Settings navigation
+### 2026-12-03 — Added a Windows silent update service with automatic app restart and rollback if startup fails
 
-Windows 2.0.2 (320–321)
+Windows 2.0.58 (410)
 
-- Fixed the app window opening on launch and preserved Settings scroll position when returning from subpages.
+- Added a Windows silent update service with automatic app restart and rollback if startup fails. One installer run is required to install the service.
 
-Documentation: [Settings](https://docs.smproxy.io/en/settings/).
-
+Documentation: [Updating the application](https://docs.smproxy.io/en/settings/).
 
 ## Getting started
 
@@ -133,3 +133,14 @@ SMProxy App is free, has no ads and no in-app purchases. If it is useful to you,
 ---
 
 © RB Media FZC LLC · [smproxy.io](https://smproxy.io)
+
+
+<!-- browser-extension-links -->
+## Browser extension
+
+[Chrome / Edge](https://chromewebstore.google.com/detail/smproxy/cjoagcphajeoichphainpmheoeadjlkp) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/smproxy/) · [Setup and features](https://smproxy.io/browser-extension.html)
+
+[Chromium ZIP · 0.1.6](https://gitlab.com/api/v4/projects/85891243/packages/generic/browser-extension/0.1.6/SMProxy-Browser-Chromium-Store-0.1.6.zip) · [Firefox ZIP · 0.1.6](https://gitlab.com/api/v4/projects/85891243/packages/generic/browser-extension/0.1.6/SMProxy-Browser-Firefox-Store-0.1.6.zip) · [SHA-256](https://gitlab.com/api/v4/projects/85891243/packages/generic/browser-extension/0.1.6/SHA256SUMS-browser-0.1.6.txt)
+
+ZIP packages are for manual testing and development; normal Firefox installation uses Add-ons.
+<!-- /browser-extension-links -->

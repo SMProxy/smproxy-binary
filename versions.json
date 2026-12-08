@@ -1,37 +1,37 @@
 {
   "windows": {
-    "version": "2.0.2",
-    "build": 326,
-    "url": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-Setup-2.0.2-326.exe"
+    "version": "2.0.75",
+    "build": 427,
+    "url": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-Setup-2.0.75-427.exe"
   },
   "linux": {
-    "version": "2.0.2",
-    "build": 326,
-    "deb_x64": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-2.0.2-326-amd64.deb",
-    "deb_arm64": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-2.0.2-326-arm64.deb",
-    "rpm_x64": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-2.0.2-326.x86_64.rpm",
-    "rpm_arm64": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-2.0.2-326.aarch64.rpm"
+    "version": "2.0.75",
+    "build": 427,
+    "deb_x64": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-2.0.75-427-amd64.deb",
+    "deb_arm64": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-2.0.75-427-arm64.deb",
+    "rpm_x64": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-2.0.75-427.x86_64.rpm",
+    "rpm_arm64": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-2.0.75-427.aarch64.rpm"
   },
   "android": {
-    "version": "3.0.1",
-    "build": 570,
-    "play_build": 526,
-    "url": "https://play.google.com/store/apps/details?id=com.smartvpnru.app",
-    "apk_url": "https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-570.apk"
+    "version": "3.0.10",
+    "build": 656,
+    "play_build": 649,
+    "url": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-656.apk",
+    "apk_url": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-656.apk"
   },
   "ios": {
-    "version": "3.0.32",
-    "build": 418,
+    "version": "3.0.72",
+    "build": 507,
     "url": "https://apps.apple.com/ru/app/smproxy/id6783880283"
   },
   "macos": {
-    "version": "3.0.11",
-    "build": 396,
+    "version": "3.0.45",
+    "build": 461,
     "url": "https://apps.apple.com/ru/app/smproxy/id6783880283?mt=12"
   },
   "tvos": {
-    "version": "3.0.38",
-    "build": 434,
+    "version": "3.0.72",
+    "build": 507,
     "url": "https://apps.apple.com/ru/app/smproxy/id6783880283"
   }
 }

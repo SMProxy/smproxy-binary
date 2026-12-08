@@ -4,6 +4,226 @@
 
 Release history across Apple, Android, Windows and Linux. Apple TestFlight availability and App Store production releases are separate; current published download metadata is in [versions.json](versions.json).
 
+## 2026-12-06 — WireGuard and AmneziaWG now use a 25-second keepalive when none is specified in the configuration
+
+Windows/Linux 2.0.73 (425), Android 3.0.8 (654)
+
+- WireGuard and AmneziaWG now use a 25-second keepalive when none is specified in the configuration. Explicit values, including disabling keepalive, are preserved.
+
+Documentation: [Connection](https://docs.smproxy.io/en/settings/connection/).
+
+## 2026-12-06 — Added experimental NaiveProxy, Mieru and HTTP/HTTPS proxy support, including QR codes and encrypted imports
+
+Windows/Linux 2.0.72 (424), Android 3.0.7 (653)
+
+- Added experimental NaiveProxy, Mieru and HTTP/HTTPS proxy support, including QR codes and encrypted imports.
+- The ‘Connected’ status now appears after verifying data transfer through the VPN. Added checking and server-unavailable states with retries. The tunnel and connection timer are preserved.
+
+Documentation: [Link formats](https://docs.smproxy.io/en/dev-docs/link-formats/).
+
+## 2026-12-04 — While the app is open, it checks the connected server and displays its latency
+
+Apple 3.0.64–3.0.66 (498–500), Android 3.0.4 (647–649), Windows/Linux 2.0.67–2.0.69 (419–421)
+
+- While the app is open, it checks the connected server and displays its latency. If the server does not respond, it shows ‘Server unavailable’. The check does not disconnect or restart the VPN.
+
+Documentation: [Connection](https://docs.smproxy.io/en/settings/connection/).
+
+## 2026-12-04 — The app now launches after successful installation without a final setup screen
+
+Windows 2.0.59–2.0.66 (411–418)
+
+- The app now launches after successful installation without a final setup screen. Improved network preparation before connecting after an update.
+
+Documentation: [Updating the application](https://docs.smproxy.io/en/settings/).
+
+## 2026-12-03 — Added a Windows silent update service with automatic app restart and rollback if startup fails
+
+Windows 2.0.58 (410)
+
+- Added a Windows silent update service with automatic app restart and rollback if startup fails. One installer run is required to install the service.
+
+Documentation: [Updating the application](https://docs.smproxy.io/en/settings/).
+
+## 2026-12-03 — Routing profile changes take effect the next time the tunnel starts
+
+iOS/tvOS 3.0.62 (496), macOS 3.0.63 (497), Android 3.0.4 (646), Windows/Linux 2.0.57 (409)
+
+- Routing profile changes take effect the next time the tunnel starts. Active connections keep their existing routing rules and DNS settings.
+
+Documentation: [Routing profiles](https://docs.smproxy.io/en/settings/routing-profiles/).
+
+## 2026-12-03 — Removed the mandatory VPN connectivity check that caused connections to be stopped incorrectly
+
+Apple 3.0.61 (495), Android 3.0.4 (645), Windows/Linux 2.0.56 (408)
+
+- Removed the mandatory VPN connectivity check that caused connections to be stopped incorrectly.
+
+Documentation: [Connection](https://docs.smproxy.io/en/settings/connection/).
+
+## 2026-12-03 — The ‘Connected’ status now appears after verifying data transfer through the VPN
+
+Apple 3.0.60 (494), Android 3.0.4 (644), Windows/Linux 2.0.55 (407)
+
+- The ‘Connected’ status now appears after verifying data transfer through the VPN. If connectivity cannot be verified, the failed connection is stopped with an error.
+
+Documentation: [Connection](https://docs.smproxy.io/en/settings/connection/).
+
+## 2026-12-03 — Fixed the auto-connect animation at startup. Prevented incompatible local Mux settings for VLESS Vision TCP connections; subscription settings retain priority
+
+Apple 3.0.59 (493), Android 3.0.3 (643), Windows/Linux 2.0.54 (406)
+
+- Fixed the auto-connect animation at startup. Prevented incompatible local Mux settings for VLESS Vision TCP connections; subscription settings retain priority.
+
+Documentation: [Multiplexing](https://docs.smproxy.io/en/settings/multiplexing/).
+
+## 2026-12-02 — Fixed importing routing profiles from subscriptions when extra text follows the link in the header
+
+Apple 3.0.58 (492), Android 3.0.2–3.0.3 (641–642), Windows/Linux 2.0.53 (405)
+
+- Fixed importing routing profiles from subscriptions when extra text follows the link in the header.
+
+Documentation: [Routing profiles](https://docs.smproxy.io/en/dev-docs/routing-profiles/).
+
+## 2026-11-30 — Fixed the timer reset for new connections when toggling VPN through the Android tile or iPhone widget
+
+Apple 3.0.56–3.0.57 (490–491), Android 3.0.1–3.0.2 (638–640), Windows/Linux 2.0.50–2.0.51 (402–403)
+
+- Fixed the timer reset for new connections when toggling VPN through the Android tile or iPhone widget. Opening the app and automatic recovery preserve the timer.
+
+Documentation: [Connection](https://docs.smproxy.io/en/settings/connection/).
+
+## 2026-11-30 — Added notifications for new support replies with direct access to the conversation and duplicate protection
+
+Apple 3.0.55 (489), Android 3.0.1 (637), Windows/Linux 2.0.48–2.0.49 (400–401)
+
+- Added notifications for new support replies with direct access to the conversation and duplicate protection. Updated the Android VPN tile status and macOS bottom navigation.
+
+Documentation: [Support](https://docs.smproxy.io/en/settings/provider-support/).
+
+## 2026-11-30 — Fixed unnecessary reconnections when opening the app
+
+Apple 3.0.54 (488), Android 3.0.1 (636), Windows 2.0.45–2.0.47 (397–399), Linux 2.0.45–2.0.46 (397–398)
+
+- Fixed unnecessary reconnections when opening the app. Active VPN sessions and connection timers are preserved.
+
+Documentation: [Connection](https://docs.smproxy.io/en/settings/connection/).
+
+## 2026-11-30 — Updated bundled geodata
+
+Apple 3.0.54 (487), Android 3.0.1 (635), Windows/Linux 2.0.44 (396)
+
+- Updated bundled geodata. Fixed a false ‘No server selected’ error on iPhone when subscription metadata changes.
+
+Documentation: [GeoIP / GeoSite](https://docs.smproxy.io/en/dev-docs/geoip-geosite/) · [Connection](https://docs.smproxy.io/en/settings/connection/).
+
+## 2026-11-29 — XMUX settings in XHTTP
+
+Apple 3.0.53 (485), iOS 3.0.54 (486), Android 3.0.1 (627–634), Windows/Linux 2.0.43 (395)
+
+- Fixed XMUX settings in XHTTP profiles with advanced parameters. Provider settings retain priority.
+
+Documentation: [Connection](https://docs.smproxy.io/en/settings/connection/).
+
+## 2026-11-29 — VPN connectivity checks
+
+Android 3.0.1 (626)
+
+- Added VPN connectivity checks and tunnel recovery after a confirmed failure.
+
+Documentation: [Connection](https://docs.smproxy.io/en/settings/connection/).
+
+## 2026-11-28 — App swipe and VPN notification
+
+Android 3.0.1 (625)
+
+- Added an option to disconnect VPN when swiping the app away from recent apps. VPN keeps running by default. Fixed notification cleanup after VPN stops.
+
+Documentation: [Connection](https://docs.smproxy.io/en/settings/connection/).
+
+## 2026-11-28 — VPN recovery
+
+Apple 3.0.52 (484), Android 3.0.1 (624)
+
+- Fixed VPN recovery after brief internet outages and network changes on mobile devices. The selected server and connection timer are preserved.
+
+Documentation: [Connection](https://docs.smproxy.io/en/settings/connection/).
+
+## 2026-11-27 — Glass appearance
+
+Apple 3.0.50–3.0.52 (477–483), Android 3.0.1 (617–623), Windows/Linux 2.0.37–2.0.42 (389–394)
+
+- Updated the glass appearance of the interface. The Favorites tab is now called Connection. Fixed the size of the support close button.
+
+Documentation: [Glass appearance](https://docs.smproxy.io/en/settings/privacy-data-appearance/).
+
+## 2026-11-27 — Subscription appearance
+
+Apple 3.0.50 (475–476), Android 3.0.1 (615–616), Windows/Linux 2.0.35–2.0.36 (387–388)
+
+- Provider button styles, text sizes and spacing apply only to their subscription. Clarified the separation between subscription and app settings.
+
+Documentation: [Subscription appearance](https://docs.smproxy.io/en/dev-docs/subscription-appearance/).
+
+## 2026-11-27 — In-app provider support
+
+Apple 3.0.49 (465–466), Android 3.0.1 (601–604), Windows/Linux 2.0.27–2.0.28 (379–380)
+
+- Added in-app provider support: encrypted conversations, attachments and reply history.
+- Fixed VPN shutdown on Android: a stuck tunnel no longer prevents other VPN apps from connecting.
+- Updated the dark theme on mobile. Tabs are renamed Subscriptions and Favorites and reordered. Fixed the desktop interface freezing while disconnecting VPN.
+
+Documentation: [Subscriptions and support](https://docs.smproxy.io/en/settings/subscriptions/).
+
+## 2026-11-26 — Geo database recovery
+
+Apple 3.0.48 (464), Android 3.0.1 (600), Windows/Linux 2.0.26 (378)
+
+- Added geo database retries after connecting without geo-based rules when downloading before connection failed.
+
+Documentation: [GeoIP / GeoSite loading](https://docs.smproxy.io/en/dev-docs/geoip-geosite/).
+
+## 2026-11-25 — Plain VLESS compatibility
+
+Apple3.0.46(462), Android3.0.1(598), Windows/Linux2.0.23(375)
+
+- Restored compatibility with VLESS configurations without TLS or additional encryption.
+
+Documentation: [VLESS without TLS](https://docs.smproxy.io/en/dev-docs/link-formats/#plain-vless).
+
+## 2026-11-24 — Local public-key encryption with crypt2
+
+Apple3.0.45(460), Android3.0.1(596), Windows/Linux2.0.21(373)
+
+- Added crypt2: subscriptions and header values can be encrypted locally with a public key without calling the SMProxy API. Compatibility with crypt1 is preserved.
+
+Documentation: [crypt2 format, public key and local encryption examples](https://docs.smproxy.io/en/dev-docs/deep-links-smproxy/#crypt2-local-public-key-encryption).
+
+## 2026-11-23 — Windows connections and tray menu
+
+Windows/Linux 2.0.15 (367)
+
+- Fixed VLESS and other TCP-based protocol connections on Windows while the VPN is active.
+- Removed native tray-menu animations and redundant icon and tooltip updates.
+
+Documentation: [Connection settings](https://docs.smproxy.io/en/settings/connection/).
+
+## 2026-11-23 — System DNS for server addresses
+
+Android 3.0.1 (594) · Windows/Linux 2.0.11 (363) · Apple 3.0.43 (458, TestFlight)
+
+- Fixed connections to servers with domain names by adding system DNS resolution independent of the VPN.
+
+Documentation: [Connection settings](https://docs.smproxy.io/en/settings/connection/).
+
+## 2026-11-20 — Recovery after switching networks
+
+Windows/Linux 2.0.2 (327)
+
+- Added automatic VPN recovery when switching network adapters. Grouped font size and spacing settings into collapsible sections.
+
+Documentation: [Settings](https://docs.smproxy.io/en/settings/connection/).
+
 ## 2026-11-20 — Download reliability
 
 Android 3.0.1 (569–570) · Windows/Linux 2.0.2 (326) · Apple 3.0.39 (436, TestFlight)

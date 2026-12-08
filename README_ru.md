@@ -2,9 +2,9 @@
 
 [English](README.md) · **Русский**
 
-> **Основная площадка сборок SMProxy — GitLab.** Ссылки ниже и `versions.json` ведут на актуальные файлы. [Зеркало GitHub](https://github.com/SMProxy/smproxy-binary) сейчас не обновляется.
+> **Основная площадка сборок SMProxy — GitLab.** Ссылки ниже и `versions.json` ведут на актуальные файлы. [Зеркало GitHub](https://github.com/SMProxy/smproxy-binary) обновляется вместе с GitLab.
 
-**Быстрый и простой VPN-клиент для VLESS, Reality, VMess, Trojan, Shadowsocks, WireGuard, AmneziaWG, Hysteria2, TUIC v5 и AnyTLS на всех ваших устройствах.**
+**Быстрый и простой VPN-клиент для VLESS, Reality, VMess, Trojan, Shadowsocks, WireGuard, AmneziaWG, Hysteria2, TUIC v5, AnyTLS, NaiveProxy, Mieru, SOCKS и HTTP/HTTPS-прокси на всех ваших устройствах.**
 
 ### 🌐 Сайт — **https://smproxy.io**
 
@@ -14,7 +14,7 @@ SMProxy — клиент: приложение не предоставляет �
 
 ## Протоколы
 
-**VLESS** · **Reality** · **VMess** · **Trojan** · **Shadowsocks** · **WireGuard** · **AmneziaWG** · **Hysteria2** · **TUIC v5** · **AnyTLS** — поддержка разных протоколов на одном ядре Xray.
+**VLESS** · **Reality** · **VMess** · **Trojan** · **Shadowsocks** · **WireGuard** · **AmneziaWG** · **Hysteria2** · **TUIC v5** · **AnyTLS** · **NaiveProxy** · **Mieru** · **SOCKS** · **HTTP/HTTPS** — поддержка разных протоколов на одном ядре Xray.
 
 **AmneziaWG** — WireGuard с маскировкой трафика: сохраняет скорость и простоту, затрудняя распознавание соединения. Сервер можно добавить по ссылке `wireguard://`, QR-коду или файлу; параметры маскировки предоставляет провайдер.
 
@@ -60,46 +60,46 @@ sudo rpm -U ./SMProxy-x86_64.rpm    # Fedora / RHEL, x86_64
 
 ## Последние изменения
 
-### 2026-11-20 — Надёжность загрузок
+### 2026-12-06 — Для WireGuard и AmneziaWG добавлен keepalive 25 секунд, если он не указан в конфигурации
 
-Android 3.0.1 (569–570) · Windows/Linux 2.0.2 (326) · Apple 3.0.39 (436, TestFlight)
+Windows/Linux 2.0.73 (425), Android 3.0.8 (654)
 
-- Улучшены загрузка подписок, геобаз и профилей маршрутизации и проверка обновлений. Добавлена защита от зависаний при сетевых ошибках и повторных одновременных запросов.
+- Для WireGuard и AmneziaWG добавлен keepalive 25 секунд, если он не указан в конфигурации. Явные значения, включая отключение, сохраняются.
 
-Документация: [Настройки](https://docs.smproxy.io/settings/).
+Документация: [Подключение](https://docs.smproxy.io/settings/connection/).
 
-### 2026-11-20 — Ошибки при импорте конфигураций
+### 2026-12-06 — Добавлена тестовая поддержка NaiveProxy, Mieru и HTTP/HTTPS-прокси
 
-Windows 2.0.2 (324)
+Windows/Linux 2.0.72 (424), Android 3.0.7 (653)
 
-- Исправлено отображение ошибок при импорте локальных конфигураций и ссылок на отдельные серверы.
+- Добавлена тестовая поддержка NaiveProxy, Mieru и HTTP/HTTPS-прокси. Новые ссылки работают с QR-кодами и шифрованным импортом.
+- Статус „Подключено“ появляется после проверки передачи данных через VPN. Добавлены состояния проверки и недоступности сервера с повторными попытками. Туннель и таймер сохраняются.
 
-Документация: [Настройки](https://docs.smproxy.io/settings/).
+Документация: [Форматы ссылок](https://docs.smproxy.io/dev-docs/link-formats/).
 
-### 2026-11-20 — Подключение AmneziaWG и отзывчивость Windows
+### 2026-12-04 — При открытом приложении проверяется доступность подключённого сервера и показывается задержка
 
-Windows 2.0.2 (323)
+Apple 3.0.64–3.0.66 (498–500), Android 3.0.4 (647–649), Windows/Linux 2.0.67–2.0.69 (419–421)
 
-- Исправлено подключение WireGuard/AmneziaWG и зависание интерфейса при ошибках подключения.
+- При открытом приложении проверяется доступность подключённого сервера и показывается задержка. Если сервер не отвечает, отображается „Сервер недоступен“. Проверка не отключает и не перезапускает VPN.
 
-Документация: [Настройки](https://docs.smproxy.io/settings/).
+Документация: [Подключение](https://docs.smproxy.io/settings/connection/).
 
-### 2026-11-19 — Восстановление сети
+### 2026-12-04 — После успешной установки приложение запускается без завершающего окна
 
-Windows/Linux 2.0.2 (322)
+Windows 2.0.59–2.0.66 (411–418)
 
-- Исправлена работа VPN при отключении и восстановлении сетевого адаптера.
+- После успешной установки приложение запускается без завершающего окна. Улучшена подготовка сети перед подключением после обновления.
 
-Документация: [Настройки VPN](https://docs.smproxy.io/settings/).
+Документация: [Обновление приложения](https://docs.smproxy.io/settings/).
 
-### 2026-11-19 — Окно запуска и возврат в настройки
+### 2026-12-03 — Добавлена служба тихого обновления Windows с перезапуском приложения и откатом при неудачном запуске
 
-Windows 2.0.2 (320–321)
+Windows 2.0.58 (410)
 
-- Исправлены открытие окна при запуске и сохранение прокрутки настроек при возврате из подразделов.
+- Добавлена служба тихого обновления Windows с перезапуском приложения и откатом при неудачном запуске. Для установки службы нужен один запуск установщика.
 
-Документация: [Настройки](https://docs.smproxy.io/settings/).
-
+Документация: [Обновление приложения](https://docs.smproxy.io/settings/).
 
 ## Начало работы
 
@@ -132,3 +132,14 @@ SMProxy бесплатен, без рекламы и встроенных пок
 ---
 
 © RB Media FZC LLC · [smproxy.io](https://smproxy.io)
+
+
+<!-- browser-extension-links -->
+## Расширение браузера
+
+[Chrome / Edge](https://chromewebstore.google.com/detail/smproxy/cjoagcphajeoichphainpmheoeadjlkp) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/smproxy/) · [Установка и возможности](https://smproxy.io/browser-extension-ru.html)
+
+[Chromium ZIP · 0.1.6](https://gitlab.com/api/v4/projects/85891243/packages/generic/browser-extension/0.1.6/SMProxy-Browser-Chromium-Store-0.1.6.zip) · [Firefox ZIP · 0.1.6](https://gitlab.com/api/v4/projects/85891243/packages/generic/browser-extension/0.1.6/SMProxy-Browser-Firefox-Store-0.1.6.zip) · [SHA-256](https://gitlab.com/api/v4/projects/85891243/packages/generic/browser-extension/0.1.6/SHA256SUMS-browser-0.1.6.txt)
+
+ZIP-пакеты предназначены для ручного тестирования и разработки; обычная установка Firefox — через магазин Add-ons.
+<!-- /browser-extension-links -->
