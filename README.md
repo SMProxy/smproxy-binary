@@ -61,6 +61,12 @@ Checksums live in [`SHA256SUMS.txt`](https://gitlab.com/smproxy/smproxy-binary/-
 
 ## Latest changes
 
+### 2026-12-09 — Added startup recovery when saved data cannot be decrypted
+
+Windows 2.0.76 (428)
+
+- Added startup recovery when saved data cannot be decrypted. Existing files are preserved in a recovery folder before new storage is created.
+
 ### 2026-12-06 — WireGuard and AmneziaWG now use a 25-second keepalive when none is specified in the configuration
 
 Windows/Linux 2.0.73 (425), Android 3.0.8 (654)
@@ -91,14 +97,6 @@ Documentation: [Connection](https://docs.smproxy.io/en/settings/connection/).
 Windows 2.0.59–2.0.66 (411–418)
 
 - The app now launches after successful installation without a final setup screen. Improved network preparation before connecting after an update.
-
-Documentation: [Updating the application](https://docs.smproxy.io/en/settings/).
-
-### 2026-12-03 — Added a Windows silent update service with automatic app restart and rollback if startup fails
-
-Windows 2.0.58 (410)
-
-- Added a Windows silent update service with automatic app restart and rollback if startup fails. One installer run is required to install the service.
 
 Documentation: [Updating the application](https://docs.smproxy.io/en/settings/).
 

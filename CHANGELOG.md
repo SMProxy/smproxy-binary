@@ -4,6 +4,12 @@
 
 Release history across Apple, Android, Windows and Linux. Apple TestFlight availability and App Store production releases are separate; current published download metadata is in [versions.json](versions.json).
 
+## 2026-12-09 — Added startup recovery when saved data cannot be decrypted
+
+Windows 2.0.76 (428)
+
+- Added startup recovery when saved data cannot be decrypted. Existing files are preserved in a recovery folder before new storage is created.
+
 ## 2026-12-06 — WireGuard and AmneziaWG now use a 25-second keepalive when none is specified in the configuration
 
 Windows/Linux 2.0.73 (425), Android 3.0.8 (654)
