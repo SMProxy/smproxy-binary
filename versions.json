@@ -5,19 +5,19 @@
     "url": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-Setup-2.0.76-428.exe"
   },
   "linux": {
-    "version": "2.0.75",
-    "build": 427,
-    "deb_x64": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-2.0.75-427-amd64.deb",
-    "deb_arm64": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-2.0.75-427-arm64.deb",
-    "rpm_x64": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-2.0.75-427.x86_64.rpm",
-    "rpm_arm64": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-2.0.75-427.aarch64.rpm"
+    "version": "2.0.77",
+    "build": 429,
+    "deb_x64": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-2.0.77-429-amd64.deb",
+    "deb_arm64": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-2.0.77-429-arm64.deb",
+    "rpm_x64": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-2.0.77-429.x86_64.rpm",
+    "rpm_arm64": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-2.0.77-429.aarch64.rpm"
   },
   "android": {
     "version": "3.0.10",
-    "build": 656,
+    "build": 657,
     "play_build": 649,
-    "url": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-656.apk",
-    "apk_url": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-656.apk"
+    "url": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-657.apk",
+    "apk_url": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-657.apk"
   },
   "ios": {
     "version": "3.0.72",
