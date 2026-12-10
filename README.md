@@ -63,12 +63,12 @@ Checksums live in [`SHA256SUMS.txt`](https://gitlab.com/smproxy/smproxy-binary/-
 
 ### 2026-12-10 — Added server filters by country, protocol and transport
 
-Android 3.0.10 (657) · Linux 2.0.77 (429) · Apple 3.0.73 (508) · Lite iOS/tvOS 1.0.1 (10) · Browser 0.1.7
+Android 3.0.10 (657) · Windows/Linux 2.0.77 (429) · Apple 3.0.73 (508) · Lite iOS/tvOS 1.0.1 (10) · Browser 0.1.7
 
 Apple / Lite / extensions: store review.
 
 - Added server filters by country, protocol and transport. [Docs](https://docs.smproxy.io/en/settings/subscriptions/)
-- Linux: Fixed line breaks in subscription announcements.
+- Windows/Linux: Fixed line breaks in subscription announcements.
 - Lite iOS/tvOS: On first launch, subscriptions are automatically copied from an installed SMProxy app.
 
 ### 2026-12-09 — Added startup recovery when saved data cannot be decrypted

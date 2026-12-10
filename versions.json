@@ -1,8 +1,8 @@
 {
   "windows": {
-    "version": "2.0.76",
-    "build": 428,
-    "url": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-Setup-2.0.76-428.exe"
+    "version": "2.0.77",
+    "build": 429,
+    "url": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-Setup-2.0.77-429.exe"
   },
   "linux": {
     "version": "2.0.77",
