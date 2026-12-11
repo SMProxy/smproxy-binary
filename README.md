@@ -62,6 +62,15 @@ Checksums live in [`SHA256SUMS.txt`](https://gitlab.com/smproxy/smproxy-binary/-
 ## Latest changes
 
 
+
+### 2026-12-11 — Added manual server selection for automatic profiles from one or more subscriptions
+
+Android 3.0.13 (661) · Windows/Linux 2.0.81 (433)
+
+- Added manual server selection for automatic profiles from one or more subscriptions. Search and filters preserve the selected set.
+
+Documentation: [Automatic server selection](https://docs.smproxy.io/en/settings/subscriptions/).
+
 ### 2026-12-11 — Added Sudoku, Snell 6, TrustTunnel and ShadowQUIC
 
 Android 3.0.12 (660) · Windows/Linux 2.0.80 (432) · Apple 3.0.76 (511) · Lite iOS 1.0.4 (13) · Browser 0.1.10
@@ -93,15 +102,6 @@ Windows/Linux 2.0.73 (425), Android 3.0.8 (654)
 - WireGuard and AmneziaWG now use a 25-second keepalive when none is specified in the configuration. Explicit values, including disabling keepalive, are preserved.
 
 Documentation: [Connection](https://docs.smproxy.io/en/settings/connection/).
-
-### 2026-12-06 — Added experimental NaiveProxy, Mieru and HTTP/HTTPS proxy support, including QR codes and encrypted imports
-
-Windows/Linux 2.0.72 (424), Android 3.0.7 (653)
-
-- Added experimental NaiveProxy, Mieru and HTTP/HTTPS proxy support, including QR codes and encrypted imports.
-- The ‘Connected’ status now appears after verifying data transfer through the VPN. Added checking and server-unavailable states with retries. The tunnel and connection timer are preserved.
-
-Documentation: [Link formats](https://docs.smproxy.io/en/dev-docs/link-formats/).
 
 ## Getting started
 

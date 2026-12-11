@@ -1,23 +1,23 @@
 {
   "windows": {
-    "version": "2.0.80",
-    "build": 432,
-    "url": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-Setup-2.0.80-432.exe"
+    "version": "2.0.81",
+    "build": 433,
+    "url": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-Setup-2.0.81-433.exe"
   },
   "linux": {
-    "version": "2.0.80",
-    "build": 432,
-    "deb_x64": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-2.0.80-432-amd64.deb",
-    "deb_arm64": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-2.0.80-432-arm64.deb",
-    "rpm_x64": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-2.0.80-432.x86_64.rpm",
-    "rpm_arm64": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-2.0.80-432.aarch64.rpm"
+    "version": "2.0.81",
+    "build": 433,
+    "deb_x64": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-2.0.81-433-amd64.deb",
+    "deb_arm64": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-2.0.81-433-arm64.deb",
+    "rpm_x64": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-2.0.81-433.x86_64.rpm",
+    "rpm_arm64": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-2.0.81-433.aarch64.rpm"
   },
   "android": {
-    "version": "3.0.12",
-    "build": 660,
+    "version": "3.0.13",
+    "build": 661,
     "play_build": 649,
-    "url": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-660.apk",
-    "apk_url": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-660.apk"
+    "url": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-661.apk",
+    "apk_url": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-661.apk"
   },
   "ios": {
     "version": "3.0.75",

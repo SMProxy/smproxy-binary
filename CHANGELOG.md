@@ -4,6 +4,14 @@
 
 Release history across Apple, Android, Windows and Linux. Apple TestFlight availability and App Store production releases are separate; current published download metadata is in [versions.json](versions.json).
 
+## 2026-12-11 — Added manual server selection for automatic profiles from one or more subscriptions
+
+Android 3.0.13 (661) · Windows/Linux 2.0.81 (433)
+
+- Added manual server selection for automatic profiles from one or more subscriptions. Search and filters preserve the selected set.
+
+Documentation: [Automatic server selection](https://docs.smproxy.io/en/settings/subscriptions/).
+
 ## 2026-12-11 — Added Sudoku, Snell 6, TrustTunnel and ShadowQUIC
 
 Android 3.0.12 (660) · Windows/Linux 2.0.80 (432) · Apple 3.0.76 (511) · Lite iOS 1.0.4 (13) · Browser 0.1.10
