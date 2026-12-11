@@ -4,6 +4,14 @@
 
 Release history across Apple, Android, Windows and Linux. Apple TestFlight availability and App Store production releases are separate; current published download metadata is in [versions.json](versions.json).
 
+## 2026-12-11 — Fixed Windows virtual network adapter recovery when startup reports ‘The file already exists’
+
+Windows 2.0.82 (434)
+
+- Fixed Windows virtual network adapter recovery when startup reports ‘The file already exists’.
+
+Documentation: [VPN connection](https://docs.smproxy.io/en/settings/connection/).
+
 ## 2026-12-11 — Added manual server selection for automatic profiles from one or more subscriptions
 
 Android 3.0.13 (661) · Windows/Linux 2.0.81 (433) · Apple 3.0.77 (512) · SMProxy Lite 1.0.5 (14)

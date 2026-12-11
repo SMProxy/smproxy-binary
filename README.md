@@ -63,6 +63,15 @@ Checksums live in [`SHA256SUMS.txt`](https://gitlab.com/smproxy/smproxy-binary/-
 
 
 
+
+### 2026-12-11 — Fixed Windows virtual network adapter recovery when startup reports ‘The file already exists’
+
+Windows 2.0.82 (434)
+
+- Fixed Windows virtual network adapter recovery when startup reports ‘The file already exists’.
+
+Documentation: [VPN connection](https://docs.smproxy.io/en/settings/connection/).
+
 ### 2026-12-11 — Added manual server selection for automatic profiles from one or more subscriptions
 
 Android 3.0.13 (661) · Windows/Linux 2.0.81 (433) · Apple 3.0.77 (512) · SMProxy Lite 1.0.5 (14)
@@ -94,14 +103,6 @@ Apple / Lite / extensions: store review.
 Windows 2.0.76 (428)
 
 - Added startup recovery when saved data cannot be decrypted. Existing files are preserved in a recovery folder before new storage is created.
-
-### 2026-12-06 — WireGuard and AmneziaWG now use a 25-second keepalive when none is specified in the configuration
-
-Windows/Linux 2.0.73 (425), Android 3.0.8 (654)
-
-- WireGuard and AmneziaWG now use a 25-second keepalive when none is specified in the configuration. Explicit values, including disabling keepalive, are preserved.
-
-Documentation: [Connection](https://docs.smproxy.io/en/settings/connection/).
 
 ## Getting started
 
