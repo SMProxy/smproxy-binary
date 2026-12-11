@@ -6,7 +6,7 @@
 
 ## 2026-12-11 — Добавлены Sudoku, Snell 6, TrustTunnel и ShadowQUIC
 
-Android 3.0.12 (660) · Linux 2.0.80 (432) · Apple 3.0.76 (511) · Lite iOS 1.0.4 (13) · Browser 0.1.10
+Android 3.0.12 (660) · Windows/Linux 2.0.80 (432) · Apple 3.0.76 (511) · Lite iOS 1.0.4 (13) · Browser 0.1.10
 
 - Добавлены Sudoku, Snell 6, TrustTunnel и ShadowQUIC. TrustTunnel поддерживает HTTP/3, Sudoku — HTTP/HTTPS- и WebSocket-маскировку. Добавлена поддержка Gecko для Hysteria 2. Новые протоколы работают с импортом ссылок, файлов, QR-кодов и шифрованных конфигураций.
 
