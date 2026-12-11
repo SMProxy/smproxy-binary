@@ -4,6 +4,14 @@
 
 Release history across Apple, Android, Windows and Linux. Apple TestFlight availability and App Store production releases are separate; current published download metadata is in [versions.json](versions.json).
 
+## 2026-12-11 — Added Sudoku, Snell 6, TrustTunnel and ShadowQUIC
+
+Android 3.0.12 (660) · Linux 2.0.80 (432) · Apple 3.0.76 (511) · Lite iOS 1.0.4 (13) · Browser 0.1.10
+
+- Added Sudoku, Snell 6, TrustTunnel and ShadowQUIC. TrustTunnel supports HTTP/3; Sudoku supports HTTP/HTTPS and WebSocket masking. Added Gecko support for Hysteria 2. The new protocols support link, file, QR-code and encrypted configuration imports.
+
+Documentation: [Protocols](https://smproxy.io/protocols.html), [Link formats](https://docs.smproxy.io/en/dev-docs/link-formats/).
+
 ## 2026-12-10 — Added server filters by country, protocol and transport
 
 Android 3.0.10 (657) · Windows/Linux 2.0.77 (429) · Apple 3.0.73 (508) · Lite iOS/tvOS 1.0.1 (10) · Browser 0.1.7

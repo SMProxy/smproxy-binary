@@ -4,7 +4,7 @@
 
 > **This is the primary home of SMProxy builds.** Downloads below and `versions.json` point here. GitLab hosts current builds; the [GitHub mirror](https://github.com/SMProxy/smproxy-binary) is updated alongside GitLab.
 
-**A fast and simple VPN client for VLESS, Reality, VMess, Trojan, Shadowsocks, WireGuard, AmneziaWG, Hysteria2, TUIC v5, AnyTLS, NaiveProxy, Mieru, SOCKS and HTTP/HTTPS proxies — on every device you own.**
+**A fast and simple VPN client for VLESS, Reality, VMess, Trojan, Shadowsocks, WireGuard, AmneziaWG, Hysteria2, TUIC v5, AnyTLS, NaiveProxy, Mieru, Sudoku, Snell 6, TrustTunnel, ShadowQUIC, SOCKS and HTTP/HTTPS proxies — on every device you own.**
 
 ### 🌐 Website — **https://smproxy.io**
 
@@ -14,7 +14,7 @@ No subscriptions to buy, no in-app purchases, no accounts.
 
 ## Protocols
 
-**VLESS** · **Reality** · **VMess** · **Trojan** · **Shadowsocks** · **WireGuard** · **AmneziaWG** · **Hysteria2** · **TUIC v5** · **AnyTLS** · **NaiveProxy** · **Mieru** · **SOCKS** · **HTTP/HTTPS** — broad protocol support on a single Xray core.
+**VLESS** · **Reality** · **VMess** · **Trojan** · **Shadowsocks** · **WireGuard** · **AmneziaWG** · **Hysteria2** · **TUIC v5** · **AnyTLS** · **NaiveProxy** · **Mieru** · **Sudoku** · **Snell 6** · **TrustTunnel** · **ShadowQUIC** · **SOCKS** · **HTTP/HTTPS** — broad protocol support on a single Xray core.
 
 **AmneziaWG** is WireGuard with obfuscation: the same speed and simplicity, but the traffic is much harder to fingerprint — useful where plain WireGuard is recognised and blocked. Add a server by `wireguard://` link, QR code or config file; obfuscation parameters come from your provider.
 
@@ -61,6 +61,15 @@ Checksums live in [`SHA256SUMS.txt`](https://gitlab.com/smproxy/smproxy-binary/-
 
 ## Latest changes
 
+
+### 2026-12-11 — Added Sudoku, Snell 6, TrustTunnel and ShadowQUIC
+
+Android 3.0.12 (660) · Linux 2.0.80 (432) · Apple 3.0.76 (511) · Lite iOS 1.0.4 (13) · Browser 0.1.10
+
+- Added Sudoku, Snell 6, TrustTunnel and ShadowQUIC. TrustTunnel supports HTTP/3; Sudoku supports HTTP/HTTPS and WebSocket masking. Added Gecko support for Hysteria 2. The new protocols support link, file, QR-code and encrypted configuration imports.
+
+Documentation: [Protocols](https://smproxy.io/protocols.html), [Link formats](https://docs.smproxy.io/en/dev-docs/link-formats/).
+
 ### 2026-12-10 — Added server filters by country, protocol and transport
 
 Android 3.0.10 (657) · Windows/Linux 2.0.77 (429) · Apple 3.0.73 (508) · Lite iOS/tvOS 1.0.1 (10) · Browser 0.1.7
@@ -93,14 +102,6 @@ Windows/Linux 2.0.72 (424), Android 3.0.7 (653)
 - The ‘Connected’ status now appears after verifying data transfer through the VPN. Added checking and server-unavailable states with retries. The tunnel and connection timer are preserved.
 
 Documentation: [Link formats](https://docs.smproxy.io/en/dev-docs/link-formats/).
-
-### 2026-12-04 — While the app is open, it checks the connected server and displays its latency
-
-Apple 3.0.64–3.0.66 (498–500), Android 3.0.4 (647–649), Windows/Linux 2.0.67–2.0.69 (419–421)
-
-- While the app is open, it checks the connected server and displays its latency. If the server does not respond, it shows ‘Server unavailable’. The check does not disconnect or restart the VPN.
-
-Documentation: [Connection](https://docs.smproxy.io/en/settings/connection/).
 
 ## Getting started
 

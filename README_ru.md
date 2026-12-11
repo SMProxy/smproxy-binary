@@ -4,7 +4,7 @@
 
 > **Основная площадка сборок SMProxy — GitLab.** Ссылки ниже и `versions.json` ведут на актуальные файлы. [Зеркало GitHub](https://github.com/SMProxy/smproxy-binary) обновляется вместе с GitLab.
 
-**Быстрый и простой VPN-клиент для VLESS, Reality, VMess, Trojan, Shadowsocks, WireGuard, AmneziaWG, Hysteria2, TUIC v5, AnyTLS, NaiveProxy, Mieru, SOCKS и HTTP/HTTPS-прокси на всех ваших устройствах.**
+**Быстрый и простой VPN-клиент для VLESS, Reality, VMess, Trojan, Shadowsocks, WireGuard, AmneziaWG, Hysteria2, TUIC v5, AnyTLS, NaiveProxy, Mieru, Sudoku, Snell 6, TrustTunnel, ShadowQUIC, SOCKS и HTTP/HTTPS-прокси на всех ваших устройствах.**
 
 ### 🌐 Сайт — **https://smproxy.io**
 
@@ -14,7 +14,7 @@ SMProxy — клиент: приложение не предоставляет �
 
 ## Протоколы
 
-**VLESS** · **Reality** · **VMess** · **Trojan** · **Shadowsocks** · **WireGuard** · **AmneziaWG** · **Hysteria2** · **TUIC v5** · **AnyTLS** · **NaiveProxy** · **Mieru** · **SOCKS** · **HTTP/HTTPS** — поддержка разных протоколов на одном ядре Xray.
+**VLESS** · **Reality** · **VMess** · **Trojan** · **Shadowsocks** · **WireGuard** · **AmneziaWG** · **Hysteria2** · **TUIC v5** · **AnyTLS** · **NaiveProxy** · **Mieru** · **Sudoku** · **Snell 6** · **TrustTunnel** · **ShadowQUIC** · **SOCKS** · **HTTP/HTTPS** — поддержка разных протоколов на одном ядре Xray.
 
 **AmneziaWG** — WireGuard с маскировкой трафика: сохраняет скорость и простоту, затрудняя распознавание соединения. Сервер можно добавить по ссылке `wireguard://`, QR-коду или файлу; параметры маскировки предоставляет провайдер.
 
@@ -60,6 +60,15 @@ sudo rpm -U ./SMProxy-x86_64.rpm    # Fedora / RHEL, x86_64
 
 ## Последние изменения
 
+
+### 2026-12-11 — Добавлены Sudoku, Snell 6, TrustTunnel и ShadowQUIC
+
+Android 3.0.12 (660) · Linux 2.0.80 (432) · Apple 3.0.76 (511) · Lite iOS 1.0.4 (13) · Browser 0.1.10
+
+- Добавлены Sudoku, Snell 6, TrustTunnel и ShadowQUIC. TrustTunnel поддерживает HTTP/3, Sudoku — HTTP/HTTPS- и WebSocket-маскировку. Добавлена поддержка Gecko для Hysteria 2. Новые протоколы работают с импортом ссылок, файлов, QR-кодов и шифрованных конфигураций.
+
+Документация: [Протоколы](https://smproxy.io/protocols-ru.html), [Импорт ссылок](https://docs.smproxy.io/dev-docs/link-formats/).
+
 ### 2026-12-10 — Добавлены фильтры серверов по стране, протоколу и транспорту
 
 Android 3.0.10 (657) · Windows/Linux 2.0.77 (429) · Apple 3.0.73 (508) · Lite iOS/tvOS 1.0.1 (10) · Browser 0.1.7
@@ -92,14 +101,6 @@ Windows/Linux 2.0.72 (424), Android 3.0.7 (653)
 - Статус „Подключено“ появляется после проверки передачи данных через VPN. Добавлены состояния проверки и недоступности сервера с повторными попытками. Туннель и таймер сохраняются.
 
 Документация: [Форматы ссылок](https://docs.smproxy.io/dev-docs/link-formats/).
-
-### 2026-12-04 — При открытом приложении проверяется доступность подключённого сервера и показывается задержка
-
-Apple 3.0.64–3.0.66 (498–500), Android 3.0.4 (647–649), Windows/Linux 2.0.67–2.0.69 (419–421)
-
-- При открытом приложении проверяется доступность подключённого сервера и показывается задержка. Если сервер не отвечает, отображается „Сервер недоступен“. Проверка не отключает и не перезапускает VPN.
-
-Документация: [Подключение](https://docs.smproxy.io/settings/connection/).
 
 ## Начало работы
 
