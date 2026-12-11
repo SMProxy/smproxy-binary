@@ -6,7 +6,7 @@ Release history across Apple, Android, Windows and Linux. Apple TestFlight avail
 
 ## 2026-12-11 — Added manual server selection for automatic profiles from one or more subscriptions
 
-Android 3.0.13 (661) · Windows/Linux 2.0.81 (433)
+Android 3.0.13 (661) · Windows/Linux 2.0.81 (433) · Apple 3.0.77 (512) · SMProxy Lite 1.0.5 (14)
 
 - Added manual server selection for automatic profiles from one or more subscriptions. Search and filters preserve the selected set.
 
