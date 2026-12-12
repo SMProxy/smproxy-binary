@@ -66,6 +66,15 @@ Checksums live in [`SHA256SUMS.txt`](https://gitlab.com/smproxy/smproxy-binary/-
 
 
 
+
+### 2026-12-12 — Server availability checks no longer run continuously in the background. Checks resume when the app is opened
+
+Apple Full 3.0.79 (514) · SMProxy Lite 1.0.7 (16)
+
+- Server availability checks no longer run continuously in the background. Checks resume when the app is opened.
+
+Documentation: [Connection checks](https://docs.smproxy.io/en/settings/connection/).
+
 ### 2026-12-12 — Added a simple HTTP, HTTPS and SOCKS proxy connection form with automatic field filling from a pasted proxy string
 
 Browser extension 0.1.12
@@ -97,14 +106,6 @@ Android 3.0.13 (661) · Windows/Linux 2.0.81 (433) · Apple 3.0.77 (512) · SMPr
 - Added manual server selection for automatic profiles from one or more subscriptions. Search and filters preserve the selected set.
 
 Documentation: [Automatic server selection](https://docs.smproxy.io/en/settings/subscriptions/).
-
-### 2026-12-11 — Added Sudoku, Snell 6, TrustTunnel and ShadowQUIC
-
-Android 3.0.12 (660) · Windows/Linux 2.0.80 (432) · Apple 3.0.76 (511) · Lite iOS 1.0.4 (13) · Browser 0.1.10
-
-- Added Sudoku, Snell 6, TrustTunnel and ShadowQUIC. TrustTunnel supports HTTP/3; Sudoku supports HTTP/HTTPS and WebSocket masking. Added Gecko support for Hysteria 2. The new protocols support link, file, QR-code and encrypted configuration imports.
-
-Documentation: [Protocols](https://smproxy.io/protocols.html), [Link formats](https://docs.smproxy.io/en/dev-docs/link-formats/).
 
 ## Getting started
 

@@ -65,6 +65,15 @@ sudo rpm -U ./SMProxy-x86_64.rpm    # Fedora / RHEL, x86_64
 
 
 
+
+### 2026-12-12 — Проверки доступности сервера больше не выполняются постоянно в фоне. При открытии приложения проверка возобновляется
+
+Apple Full 3.0.79 (514) · SMProxy Lite 1.0.7 (16)
+
+- Проверки доступности сервера больше не выполняются постоянно в фоне. При открытии приложения проверка возобновляется
+
+Документация: [Проверка соединения](https://docs.smproxy.io/settings/connection/).
+
 ### 2026-12-12 — Добавлена простая форма подключения HTTP, HTTPS и SOCKS-прокси с заполнением полей из готовой строки
 
 Browser extension 0.1.12
@@ -96,14 +105,6 @@ Android 3.0.13 (661) · Windows/Linux 2.0.81 (433) · Apple 3.0.77 (512) · SMPr
 - Добавлен ручной выбор серверов для автовыбора из одной или нескольких подписок. Поиск и фильтры сохраняют отмеченный набор.
 
 Документация: [Автовыбор серверов](https://docs.smproxy.io/settings/subscriptions/).
-
-### 2026-12-11 — Добавлены Sudoku, Snell 6, TrustTunnel и ShadowQUIC
-
-Android 3.0.12 (660) · Windows/Linux 2.0.80 (432) · Apple 3.0.76 (511) · Lite iOS 1.0.4 (13) · Browser 0.1.10
-
-- Добавлены Sudoku, Snell 6, TrustTunnel и ShadowQUIC. TrustTunnel поддерживает HTTP/3, Sudoku — HTTP/HTTPS- и WebSocket-маскировку. Добавлена поддержка Gecko для Hysteria 2. Новые протоколы работают с импортом ссылок, файлов, QR-кодов и шифрованных конфигураций.
-
-Документация: [Протоколы](https://smproxy.io/protocols-ru.html), [Импорт ссылок](https://docs.smproxy.io/dev-docs/link-formats/).
 
 ## Начало работы
 

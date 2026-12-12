@@ -4,6 +4,14 @@
 
 Release history across Apple, Android, Windows and Linux. Apple TestFlight availability and App Store production releases are separate; current published download metadata is in [versions.json](versions.json).
 
+## 2026-12-12 — Server availability checks no longer run continuously in the background. Checks resume when the app is opened
+
+Apple Full 3.0.79 (514) · SMProxy Lite 1.0.7 (16)
+
+- Server availability checks no longer run continuously in the background. Checks resume when the app is opened.
+
+Documentation: [Connection checks](https://docs.smproxy.io/en/settings/connection/).
+
 ## 2026-12-12 — Added a simple HTTP, HTTPS and SOCKS proxy connection form with automatic field filling from a pasted proxy string
 
 Browser extension 0.1.12
