@@ -64,6 +64,15 @@ sudo rpm -U ./SMProxy-x86_64.rpm    # Fedora / RHEL, x86_64
 
 
 
+
+### 2026-12-12 — Добавлена простая форма подключения HTTP, HTTPS и SOCKS-прокси с заполнением полей из готовой строки
+
+Browser extension 0.1.12
+
+- Добавлена простая форма подключения HTTP, HTTPS и SOCKS-прокси с заполнением полей из готовой строки
+
+Документация: [Расширение браузера](https://docs.smproxy.io/browser-extension/).
+
 ### 2026-12-12 — Исправлена поддержка пользовательского ALPN в ссылках ShadowQUIC
 
 Android 3.0.13 (662) · Windows/Linux 2.0.83 (435)
@@ -95,16 +104,6 @@ Android 3.0.12 (660) · Windows/Linux 2.0.80 (432) · Apple 3.0.76 (511) · Lite
 - Добавлены Sudoku, Snell 6, TrustTunnel и ShadowQUIC. TrustTunnel поддерживает HTTP/3, Sudoku — HTTP/HTTPS- и WebSocket-маскировку. Добавлена поддержка Gecko для Hysteria 2. Новые протоколы работают с импортом ссылок, файлов, QR-кодов и шифрованных конфигураций.
 
 Документация: [Протоколы](https://smproxy.io/protocols-ru.html), [Импорт ссылок](https://docs.smproxy.io/dev-docs/link-formats/).
-
-### 2026-12-10 — Добавлены фильтры серверов по стране, протоколу и транспорту
-
-Android 3.0.10 (657) · Windows/Linux 2.0.77 (429) · Apple 3.0.73 (508) · Lite iOS/tvOS 1.0.1 (10) · Browser 0.1.7
-
-Apple / Lite / расширения: ревью в магазинах.
-
-- Добавлены фильтры серверов по стране, протоколу и транспорту. [Docs](https://docs.smproxy.io/settings/subscriptions/)
-- Windows/Linux: Исправлены переносы строк в объявлениях подписок.
-- Lite iOS/tvOS: При первом запуске подписки автоматически копируются из установленного SMProxy.
 
 ## Начало работы
 

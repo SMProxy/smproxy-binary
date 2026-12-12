@@ -1,16 +1,16 @@
 {
-  "version": "0.1.10",
-  "build": 10,
+  "version": "0.1.12",
+  "build": 12,
   "chromium": {
-    "url": "https://gitlab.com/api/v4/projects/85891243/packages/generic/browser-extension/0.1.10/SMProxy-Browser-Chromium-Store-0.1.10.zip",
-    "sha256": "b451b94c55367252e9db4237afe21ca772ea9023c39325dc6b3bb722889f6637",
-    "bytes": 32138,
+    "url": "https://gitlab.com/api/v4/projects/85891243/packages/generic/browser-extension/0.1.12/SMProxy-Browser-Chromium-Store-0.1.12.zip",
+    "sha256": "62099efa9c1db5d1d6e8d85863ec279d20f371579c9b4dddb2d1130918d59354",
+    "bytes": 36794,
     "store_url": "https://chromewebstore.google.com/detail/smproxy/cjoagcphajeoichphainpmheoeadjlkp"
   },
   "firefox": {
-    "url": "https://gitlab.com/api/v4/projects/85891243/packages/generic/browser-extension/0.1.10/SMProxy-Browser-Firefox-Store-0.1.10.zip",
-    "sha256": "19e39b031eb655f2b6babc2d1028accbe57b08fa90c5ff4effb38c079cec84ea",
-    "bytes": 32254,
+    "url": "https://gitlab.com/api/v4/projects/85891243/packages/generic/browser-extension/0.1.12/SMProxy-Browser-Firefox-Store-0.1.12.zip",
+    "sha256": "2db4bf0546d0e4a586c53d857381324d721d9b47f417aeee54470f1ec536c44c",
+    "bytes": 36916,
     "store_url": "https://addons.mozilla.org/en-US/firefox/addon/smproxy/"
   },
   "documentation": {

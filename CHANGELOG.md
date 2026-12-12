@@ -4,6 +4,14 @@
 
 Release history across Apple, Android, Windows and Linux. Apple TestFlight availability and App Store production releases are separate; current published download metadata is in [versions.json](versions.json).
 
+## 2026-12-12 — Added a simple HTTP, HTTPS and SOCKS proxy connection form with automatic field filling from a pasted proxy string
+
+Browser extension 0.1.12
+
+- Added a simple HTTP, HTTPS and SOCKS proxy connection form with automatic field filling from a pasted proxy string.
+
+Documentation: [Browser extension](https://docs.smproxy.io/en/browser-extension/).
+
 ## 2026-12-12 — Fixed support for custom ALPN in ShadowQUIC links
 
 Android 3.0.13 (662) · Windows/Linux 2.0.83 (435)

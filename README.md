@@ -65,6 +65,15 @@ Checksums live in [`SHA256SUMS.txt`](https://gitlab.com/smproxy/smproxy-binary/-
 
 
 
+
+### 2026-12-12 — Added a simple HTTP, HTTPS and SOCKS proxy connection form with automatic field filling from a pasted proxy string
+
+Browser extension 0.1.12
+
+- Added a simple HTTP, HTTPS and SOCKS proxy connection form with automatic field filling from a pasted proxy string.
+
+Documentation: [Browser extension](https://docs.smproxy.io/en/browser-extension/).
+
 ### 2026-12-12 — Fixed support for custom ALPN in ShadowQUIC links
 
 Android 3.0.13 (662) · Windows/Linux 2.0.83 (435)
@@ -96,16 +105,6 @@ Android 3.0.12 (660) · Windows/Linux 2.0.80 (432) · Apple 3.0.76 (511) · Lite
 - Added Sudoku, Snell 6, TrustTunnel and ShadowQUIC. TrustTunnel supports HTTP/3; Sudoku supports HTTP/HTTPS and WebSocket masking. Added Gecko support for Hysteria 2. The new protocols support link, file, QR-code and encrypted configuration imports.
 
 Documentation: [Protocols](https://smproxy.io/protocols.html), [Link formats](https://docs.smproxy.io/en/dev-docs/link-formats/).
-
-### 2026-12-10 — Added server filters by country, protocol and transport
-
-Android 3.0.10 (657) · Windows/Linux 2.0.77 (429) · Apple 3.0.73 (508) · Lite iOS/tvOS 1.0.1 (10) · Browser 0.1.7
-
-Apple / Lite / extensions: store review.
-
-- Added server filters by country, protocol and transport. [Docs](https://docs.smproxy.io/en/settings/subscriptions/)
-- Windows/Linux: Fixed line breaks in subscription announcements.
-- Lite iOS/tvOS: On first launch, subscriptions are automatically copied from an installed SMProxy app.
 
 ## Getting started
 
