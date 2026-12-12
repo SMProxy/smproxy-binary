@@ -64,6 +64,15 @@ Checksums live in [`SHA256SUMS.txt`](https://gitlab.com/smproxy/smproxy-binary/-
 
 
 
+
+### 2026-12-12 — Fixed support for custom ALPN in ShadowQUIC links
+
+Android 3.0.13 (662) · Windows/Linux 2.0.83 (435)
+
+- Fixed support for custom ALPN in ShadowQUIC links.
+
+Documentation: [Link formats](https://docs.smproxy.io/en/dev-docs/link-formats/).
+
 ### 2026-12-11 — Fixed Windows virtual network adapter recovery when startup reports ‘The file already exists’
 
 Windows 2.0.82 (434)
@@ -97,12 +106,6 @@ Apple / Lite / extensions: store review.
 - Added server filters by country, protocol and transport. [Docs](https://docs.smproxy.io/en/settings/subscriptions/)
 - Windows/Linux: Fixed line breaks in subscription announcements.
 - Lite iOS/tvOS: On first launch, subscriptions are automatically copied from an installed SMProxy app.
-
-### 2026-12-09 — Added startup recovery when saved data cannot be decrypted
-
-Windows 2.0.76 (428)
-
-- Added startup recovery when saved data cannot be decrypted. Existing files are preserved in a recovery folder before new storage is created.
 
 ## Getting started
 

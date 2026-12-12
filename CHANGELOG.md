@@ -4,6 +4,14 @@
 
 Release history across Apple, Android, Windows and Linux. Apple TestFlight availability and App Store production releases are separate; current published download metadata is in [versions.json](versions.json).
 
+## 2026-12-12 — Fixed support for custom ALPN in ShadowQUIC links
+
+Android 3.0.13 (662) · Windows/Linux 2.0.83 (435)
+
+- Fixed support for custom ALPN in ShadowQUIC links.
+
+Documentation: [Link formats](https://docs.smproxy.io/en/dev-docs/link-formats/).
+
 ## 2026-12-11 — Fixed Windows virtual network adapter recovery when startup reports ‘The file already exists’
 
 Windows 2.0.82 (434)
