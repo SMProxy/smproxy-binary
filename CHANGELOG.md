@@ -4,6 +4,14 @@
 
 Release history across Apple, Android, Windows and Linux. Apple TestFlight availability and App Store production releases are separate; current published download metadata is in [versions.json](versions.json).
 
+## 2026-12-13 — Copied connection errors now include brief diagnostics and recent events. Essential failure stages remain available when logging is disabled
+
+Apple Full 3.0.82 (517) · SMProxy Lite 1.0.10 (19) · Android 3.0.15 (664) · Windows/Linux 2.0.85 (437)
+
+- Copied connection errors now include brief diagnostics and recent events. Essential failure stages remain available when logging is disabled.
+
+Documentation: [Connection checks](https://docs.smproxy.io/en/settings/connection/).
+
 ## 2026-12-12 — Server availability checks no longer run continuously in the background. Checks resume when the app is opened
 
 Apple Full 3.0.79 (514) · SMProxy Lite 1.0.7 (16)

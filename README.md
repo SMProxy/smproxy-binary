@@ -67,6 +67,15 @@ Checksums live in [`SHA256SUMS.txt`](https://gitlab.com/smproxy/smproxy-binary/-
 
 
 
+
+### 2026-12-13 — Copied connection errors now include brief diagnostics and recent events. Essential failure stages remain available when logging is disabled
+
+Apple Full 3.0.82 (517) · SMProxy Lite 1.0.10 (19) · Android 3.0.15 (664) · Windows/Linux 2.0.85 (437)
+
+- Copied connection errors now include brief diagnostics and recent events. Essential failure stages remain available when logging is disabled.
+
+Documentation: [Connection checks](https://docs.smproxy.io/en/settings/connection/).
+
 ### 2026-12-12 — Server availability checks no longer run continuously in the background. Checks resume when the app is opened
 
 Apple Full 3.0.79 (514) · SMProxy Lite 1.0.7 (16)
@@ -98,14 +107,6 @@ Windows 2.0.82 (434)
 - Fixed Windows virtual network adapter recovery when startup reports ‘The file already exists’.
 
 Documentation: [VPN connection](https://docs.smproxy.io/en/settings/connection/).
-
-### 2026-12-11 — Added manual server selection for automatic profiles from one or more subscriptions
-
-Android 3.0.13 (661) · Windows/Linux 2.0.81 (433) · Apple 3.0.77 (512) · SMProxy Lite 1.0.5 (14)
-
-- Added manual server selection for automatic profiles from one or more subscriptions. Search and filters preserve the selected set.
-
-Documentation: [Automatic server selection](https://docs.smproxy.io/en/settings/subscriptions/).
 
 ## Getting started
 
