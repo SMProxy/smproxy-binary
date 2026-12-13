@@ -4,6 +4,14 @@
 
 Release history across Apple, Android, Windows and Linux. Apple TestFlight availability and App Store production releases are separate; current published download metadata is in [versions.json](versions.json).
 
+## 2026-12-13 — Expanded compatibility with subscription headers from Mikan and other panels: group quotas, server sections, branding, device and cache statuses. SMProxy headers retain priority
+
+Apple Full 3.0.83 (518) · SMProxy Lite 1.0.11 (20) · Android 3.0.16 (665) · Windows/Linux 2.0.86 (438) · Browser 0.1.13
+
+- Expanded compatibility with subscription headers from Mikan and other panels: group quotas, server sections, branding, device and cache statuses. SMProxy headers retain priority.
+
+Documentation: [Subscription metadata](https://docs.smproxy.io/en/dev-docs/subscription-metadata/).
+
 ## 2026-12-13 — Copied connection errors now include brief diagnostics and recent events. Essential failure stages remain available when logging is disabled
 
 Apple Full 3.0.82 (517) · SMProxy Lite 1.0.10 (19) · Android 3.0.15 (664) · Windows/Linux 2.0.85 (437)
