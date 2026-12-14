@@ -69,6 +69,15 @@ Checksums live in [`SHA256SUMS.txt`](https://github.com/SMProxy/smproxy-binary/r
 
 
 
+
+### 2026-12-14 — VPN connections use saved configurations without waiting for subscription updates. Fixed connecting from the Android tile when opening the app
+
+Apple Full 3.0.84 (519) · SMProxy Lite 1.0.12 (21) · Android 3.0.17 (666) · Windows/Linux 2.0.87 (439)
+
+- VPN connections use saved configurations without waiting for subscription updates. Fixed connecting from the Android tile when opening the app.
+
+Documentation: [Connection](https://docs.smproxy.io/en/settings/connection/).
+
 ### 2026-12-13 — Expanded compatibility with subscription headers from Mikan and other panels: group quotas, server sections, branding, device and cache statuses. SMProxy headers retain priority
 
 Apple Full 3.0.83 (518) · SMProxy Lite 1.0.11 (20) · Android 3.0.16 (665) · Windows/Linux 2.0.86 (438) · Browser 0.1.13
@@ -100,14 +109,6 @@ Browser extension 0.1.12
 - Added a simple HTTP, HTTPS and SOCKS proxy connection form with automatic field filling from a pasted proxy string.
 
 Documentation: [Browser extension](https://docs.smproxy.io/en/browser-extension/).
-
-### 2026-12-12 — Fixed support for custom ALPN in ShadowQUIC links
-
-Android 3.0.13 (662) · Windows/Linux 2.0.83 (435)
-
-- Fixed support for custom ALPN in ShadowQUIC links.
-
-Documentation: [Link formats](https://docs.smproxy.io/en/dev-docs/link-formats/).
 
 ## Getting started
 
