@@ -4,6 +4,14 @@
 
 Release history across Apple, Android, Windows and Linux. Apple TestFlight availability and App Store production releases are separate; current published download metadata is in [versions.json](versions.json).
 
+## 2026-12-14 — Fixed importing subscriptions containing ShadowQUIC, Snell, Sudoku and TrustTunnel links on Windows and Linux
+
+Windows/Linux 2.0.88 (440)
+
+- Fixed importing subscriptions containing ShadowQUIC, Snell, Sudoku and TrustTunnel links on Windows and Linux.
+
+Documentation: [Protocols and imports](https://docs.smproxy.io/en/dev-docs/link-formats/).
+
 ## 2026-12-14 — VPN connections use saved configurations without waiting for subscription updates. Fixed connecting from the Android tile when opening the app
 
 Apple Full 3.0.84 (519) · SMProxy Lite 1.0.12 (21) · Android 3.0.17 (666) · Windows/Linux 2.0.87 (439) · Browser 0.1.14

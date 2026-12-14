@@ -1,16 +1,16 @@
 {
   "windows": {
-    "version": "2.0.87",
-    "build": 439,
-    "url": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-Setup-2.0.87-439.exe"
+    "version": "2.0.88",
+    "build": 440,
+    "url": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-Setup-2.0.88-440.exe"
   },
   "linux": {
-    "version": "2.0.87",
-    "build": 439,
-    "deb_x64": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-2.0.87-439-amd64.deb",
-    "deb_arm64": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-2.0.87-439-arm64.deb",
-    "rpm_x64": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-2.0.87-439.x86_64.rpm",
-    "rpm_arm64": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-2.0.87-439.aarch64.rpm"
+    "version": "2.0.88",
+    "build": 440,
+    "deb_x64": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-2.0.88-440-amd64.deb",
+    "deb_arm64": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-2.0.88-440-arm64.deb",
+    "rpm_x64": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-2.0.88-440.x86_64.rpm",
+    "rpm_arm64": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-2.0.88-440.aarch64.rpm"
   },
   "android": {
     "version": "3.0.17",

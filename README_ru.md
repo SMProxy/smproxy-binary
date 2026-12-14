@@ -69,6 +69,15 @@ sudo rpm -U ./SMProxy-x86_64.rpm    # Fedora / RHEL, x86_64
 
 
 
+
+### 2026-12-14 — Исправлен импорт подписок со ссылками ShadowQUIC, Snell, Sudoku и TrustTunnel в Windows и Linux
+
+Windows/Linux 2.0.88 (440)
+
+- Исправлен импорт подписок со ссылками ShadowQUIC, Snell, Sudoku и TrustTunnel в Windows и Linux.
+
+Документация: [Протоколы и импорт](https://docs.smproxy.io/dev-docs/link-formats/).
+
 ### 2026-12-14 — Подключение к VPN использует сохранённую конфигурацию и не ждёт обновления подписки. Исправлен запуск из плитки Android при переходе в приложение
 
 Apple Full 3.0.84 (519) · SMProxy Lite 1.0.12 (21) · Android 3.0.17 (666) · Windows/Linux 2.0.87 (439) · Browser 0.1.14
@@ -100,14 +109,6 @@ Apple Full 3.0.79 (514) · SMProxy Lite 1.0.7 (16)
 - Проверки доступности сервера больше не выполняются постоянно в фоне. При открытии приложения проверка возобновляется
 
 Документация: [Проверка соединения](https://docs.smproxy.io/settings/connection/).
-
-### 2026-12-12 — Добавлена простая форма подключения HTTP, HTTPS и SOCKS-прокси с заполнением полей из готовой строки
-
-Browser extension 0.1.12
-
-- Добавлена простая форма подключения HTTP, HTTPS и SOCKS-прокси с заполнением полей из готовой строки
-
-Документация: [Расширение браузера](https://docs.smproxy.io/browser-extension/).
 
 ## Начало работы
 
