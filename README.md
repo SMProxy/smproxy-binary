@@ -72,7 +72,7 @@ Checksums live in [`SHA256SUMS.txt`](https://github.com/SMProxy/smproxy-binary/r
 
 ### 2026-12-14 — VPN connections use saved configurations without waiting for subscription updates. Fixed connecting from the Android tile when opening the app
 
-Apple Full 3.0.84 (519) · SMProxy Lite 1.0.12 (21) · Android 3.0.17 (666) · Windows/Linux 2.0.87 (439)
+Apple Full 3.0.84 (519) · SMProxy Lite 1.0.12 (21) · Android 3.0.17 (666) · Windows/Linux 2.0.87 (439) · Browser 0.1.14
 
 - VPN connections use saved configurations without waiting for subscription updates. Fixed connecting from the Android tile when opening the app.
 
@@ -148,7 +148,7 @@ SMProxy App is free, has no ads and no in-app purchases. If it is useful to you,
 
 [Chrome / Edge](https://chromewebstore.google.com/detail/smproxy/cjoagcphajeoichphainpmheoeadjlkp) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/smproxy/) · [Setup and features](https://smproxy.io/browser-extension.html)
 
-[Chromium ZIP · 0.1.6](https://github.com/SMProxy/smproxy-binary/releases/download/browser-extension-0.1.6/SMProxy-Browser-Chromium-Store-0.1.6.zip) · [Firefox ZIP · 0.1.6](https://github.com/SMProxy/smproxy-binary/releases/download/browser-extension-0.1.6/SMProxy-Browser-Firefox-Store-0.1.6.zip) · [SHA-256](https://github.com/SMProxy/smproxy-binary/releases/download/browser-extension-0.1.6/SHA256SUMS-browser-0.1.6.txt)
+[Chromium ZIP · 0.1.14](https://github.com/SMProxy/smproxy-binary/releases/download/browser-extension-0.1.14/SMProxy-Browser-Chromium-Store-0.1.14.zip) · [Firefox ZIP · 0.1.14](https://github.com/SMProxy/smproxy-binary/releases/download/browser-extension-0.1.14/SMProxy-Browser-Firefox-Store-0.1.14.zip) · [SHA-256](https://github.com/SMProxy/smproxy-binary/releases/download/browser-extension-0.1.14/SHA256SUMS-browser-0.1.14.txt)
 
 ZIP packages are for manual testing and development; normal Firefox installation uses Add-ons.
 <!-- /browser-extension-links -->

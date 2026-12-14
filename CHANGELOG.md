@@ -6,7 +6,7 @@ Release history across Apple, Android, Windows and Linux. Apple TestFlight avail
 
 ## 2026-12-14 — VPN connections use saved configurations without waiting for subscription updates. Fixed connecting from the Android tile when opening the app
 
-Apple Full 3.0.84 (519) · SMProxy Lite 1.0.12 (21) · Android 3.0.17 (666) · Windows/Linux 2.0.87 (439)
+Apple Full 3.0.84 (519) · SMProxy Lite 1.0.12 (21) · Android 3.0.17 (666) · Windows/Linux 2.0.87 (439) · Browser 0.1.14
 
 - VPN connections use saved configurations without waiting for subscription updates. Fixed connecting from the Android tile when opening the app.
 

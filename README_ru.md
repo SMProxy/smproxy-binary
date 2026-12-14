@@ -71,7 +71,7 @@ sudo rpm -U ./SMProxy-x86_64.rpm    # Fedora / RHEL, x86_64
 
 ### 2026-12-14 — Подключение к VPN использует сохранённую конфигурацию и не ждёт обновления подписки. Исправлен запуск из плитки Android при переходе в приложение
 
-Apple Full 3.0.84 (519) · SMProxy Lite 1.0.12 (21) · Android 3.0.17 (666) · Windows/Linux 2.0.87 (439)
+Apple Full 3.0.84 (519) · SMProxy Lite 1.0.12 (21) · Android 3.0.17 (666) · Windows/Linux 2.0.87 (439) · Browser 0.1.14
 
 - Подключение к VPN использует сохранённую конфигурацию и не ждёт обновления подписки. Исправлен запуск из плитки Android при переходе в приложение.
 
@@ -147,7 +147,7 @@ SMProxy бесплатен, без рекламы и встроенных пок
 
 [Chrome / Edge](https://chromewebstore.google.com/detail/smproxy/cjoagcphajeoichphainpmheoeadjlkp) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/smproxy/) · [Установка и возможности](https://smproxy.io/browser-extension-ru.html)
 
-[Chromium ZIP · 0.1.6](https://github.com/SMProxy/smproxy-binary/releases/download/browser-extension-0.1.6/SMProxy-Browser-Chromium-Store-0.1.6.zip) · [Firefox ZIP · 0.1.6](https://github.com/SMProxy/smproxy-binary/releases/download/browser-extension-0.1.6/SMProxy-Browser-Firefox-Store-0.1.6.zip) · [SHA-256](https://github.com/SMProxy/smproxy-binary/releases/download/browser-extension-0.1.6/SHA256SUMS-browser-0.1.6.txt)
+[Chromium ZIP · 0.1.14](https://github.com/SMProxy/smproxy-binary/releases/download/browser-extension-0.1.14/SMProxy-Browser-Chromium-Store-0.1.14.zip) · [Firefox ZIP · 0.1.14](https://github.com/SMProxy/smproxy-binary/releases/download/browser-extension-0.1.14/SMProxy-Browser-Firefox-Store-0.1.14.zip) · [SHA-256](https://github.com/SMProxy/smproxy-binary/releases/download/browser-extension-0.1.14/SHA256SUMS-browser-0.1.14.txt)
 
 ZIP-пакеты предназначены для ручного тестирования и разработки; обычная установка Firefox — через магазин Add-ons.
 <!-- /browser-extension-links -->
