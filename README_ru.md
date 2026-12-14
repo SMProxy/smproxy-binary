@@ -2,7 +2,7 @@
 
 [English](README.md) · **Русский**
 
-> **Основная площадка сборок SMProxy — GitLab.** Ссылки ниже и `versions.json` ведут на актуальные файлы. [Зеркало GitHub](https://github.com/SMProxy/smproxy-binary) обновляется вместе с GitLab.
+> **Сборки SMProxy на GitHub.** Ссылки ниже ведут на файлы GitHub Releases. [Основная площадка — GitLab](https://gitlab.com/smproxy/smproxy-binary). Автоматические обновления приложений продолжают использовать GitLab.
 
 **Быстрый и простой VPN-клиент для VLESS, Reality, VMess, Trojan, Shadowsocks, WireGuard, AmneziaWG, Hysteria2, TUIC v5, AnyTLS, NaiveProxy, Mieru, Sudoku, Snell 6, TrustTunnel, ShadowQUIC, SOCKS и HTTP/HTTPS-прокси на всех ваших устройствах.**
 
@@ -38,16 +38,16 @@ SMProxy — клиент: приложение не предоставляет �
 
 ## Скачать
 
-**Все файлы релиза, размеры и контрольные суммы: [Package Registry](https://gitlab.com/smproxy/smproxy-binary/-/packages/68033650).**
+**Все файлы релиза, размеры и контрольные суммы: [GitHub Releases](https://github.com/SMProxy/smproxy-binary/releases/tag/v1.2.0).**
 
 | Платформа | Скачать |
 |----------|---------|
 | iOS · iPadOS · macOS · Apple TV | [**App Store**](https://apps.apple.com/ru/app/smproxy/id6783880283) |
 | Android · Android TV | [**Google Play**](https://play.google.com/store/apps/details?id=com.smartvpnru.app) |
-| Android APK, включая Android TV | [SMProxy.apk](https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy.apk) |
-| Windows 10 и 11 · x64 | [SMProxy-Setup.exe](https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-Setup.exe) |
-| Linux · Debian/Ubuntu | [.deb (x86_64)](https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-amd64.deb) · [.deb (ARM64)](https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-arm64.deb) |
-| Linux · Fedora/RHEL | [.rpm (x86_64)](https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-x86_64.rpm) · [.rpm (ARM64)](https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-aarch64.rpm) |
+| Android APK, включая Android TV | [SMProxy.apk](https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy.apk) |
+| Windows 10 и 11 · x64 | [SMProxy-Setup.exe](https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-Setup.exe) |
+| Linux · Debian/Ubuntu | [.deb (x86_64)](https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-amd64.deb) · [.deb (ARM64)](https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-arm64.deb) |
+| Linux · Fedora/RHEL | [.rpm (x86_64)](https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-x86_64.rpm) · [.rpm (ARM64)](https://github.com/SMProxy/smproxy-binary/releases/download/v1.2.0/SMProxy-aarch64.rpm) |
 
 Установка в Linux из терминала:
 
@@ -56,7 +56,7 @@ sudo dpkg -i ./SMProxy-amd64.deb    # Debian / Ubuntu, x86_64
 sudo rpm -U ./SMProxy-x86_64.rpm    # Fedora / RHEL, x86_64
 ```
 
-Контрольные суммы — в [`SHA256SUMS.txt`](https://gitlab.com/smproxy/smproxy-binary/-/raw/main/SHA256SUMS.txt), текущие номера версий — в [`versions.json`](https://gitlab.com/smproxy/smproxy-binary/-/raw/main/versions.json). Актуальные сборки доступны по ссылкам GitLab выше.
+Контрольные суммы — в [`SHA256SUMS.txt`](https://github.com/SMProxy/smproxy-binary/raw/refs/heads/main/SHA256SUMS.txt), текущие номера версий — в [`versions.json`](https://github.com/SMProxy/smproxy-binary/raw/refs/heads/main/versions.json). Актуальные сборки доступны по ссылкам GitHub выше; URL автоматических обновлений в метаданных остаются на GitLab.
 
 ## Последние изменения
 
@@ -134,7 +134,7 @@ SMProxy бесплатен, без рекламы и встроенных пок
 ## Поддержка
 
 - Сайт — [smproxy.io](https://smproxy.io)
-- Проблемы со сборкой — [создать обращение](https://gitlab.com/smproxy/smproxy-binary/-/issues)
+- Проблемы со сборкой — [создать обращение](https://github.com/SMProxy/smproxy-binary/issues)
 
 ---
 
@@ -146,7 +146,7 @@ SMProxy бесплатен, без рекламы и встроенных пок
 
 [Chrome / Edge](https://chromewebstore.google.com/detail/smproxy/cjoagcphajeoichphainpmheoeadjlkp) · [Firefox](https://addons.mozilla.org/en-US/firefox/addon/smproxy/) · [Установка и возможности](https://smproxy.io/browser-extension-ru.html)
 
-[Chromium ZIP · 0.1.6](https://gitlab.com/api/v4/projects/85891243/packages/generic/browser-extension/0.1.6/SMProxy-Browser-Chromium-Store-0.1.6.zip) · [Firefox ZIP · 0.1.6](https://gitlab.com/api/v4/projects/85891243/packages/generic/browser-extension/0.1.6/SMProxy-Browser-Firefox-Store-0.1.6.zip) · [SHA-256](https://gitlab.com/api/v4/projects/85891243/packages/generic/browser-extension/0.1.6/SHA256SUMS-browser-0.1.6.txt)
+[Chromium ZIP · 0.1.6](https://github.com/SMProxy/smproxy-binary/releases/download/browser-extension-0.1.6/SMProxy-Browser-Chromium-Store-0.1.6.zip) · [Firefox ZIP · 0.1.6](https://github.com/SMProxy/smproxy-binary/releases/download/browser-extension-0.1.6/SMProxy-Browser-Firefox-Store-0.1.6.zip) · [SHA-256](https://github.com/SMProxy/smproxy-binary/releases/download/browser-extension-0.1.6/SHA256SUMS-browser-0.1.6.txt)
 
 ZIP-пакеты предназначены для ручного тестирования и разработки; обычная установка Firefox — через магазин Add-ons.
 <!-- /browser-extension-links -->
