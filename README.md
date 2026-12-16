@@ -71,6 +71,15 @@ Checksums live in [`SHA256SUMS.txt`](https://github.com/SMProxy/smproxy-binary/r
 
 
 
+
+### 2026-12-16 — Fixed loading the ShadowQUIC library when connecting on Windows
+
+Windows 2.0.89 (441)
+
+- Fixed loading the ShadowQUIC library when connecting on Windows.
+
+Documentation: [Link formats](https://docs.smproxy.io/en/dev-docs/link-formats/).
+
 ### 2026-12-14 — Fixed importing subscriptions containing ShadowQUIC, Snell, Sudoku and TrustTunnel links on Windows and Linux
 
 Windows/Linux 2.0.88 (440)
@@ -100,14 +109,6 @@ Documentation: [Subscription metadata](https://docs.smproxy.io/en/dev-docs/subsc
 Apple Full 3.0.82 (517) · SMProxy Lite 1.0.10 (19) · Android 3.0.15 (664) · Windows/Linux 2.0.85 (437)
 
 - Copied connection errors now include brief diagnostics and recent events. Essential failure stages remain available when logging is disabled.
-
-Documentation: [Connection checks](https://docs.smproxy.io/en/settings/connection/).
-
-### 2026-12-12 — Server availability checks no longer run continuously in the background. Checks resume when the app is opened
-
-Apple Full 3.0.79 (514) · SMProxy Lite 1.0.7 (16)
-
-- Server availability checks no longer run continuously in the background. Checks resume when the app is opened.
 
 Documentation: [Connection checks](https://docs.smproxy.io/en/settings/connection/).
 

@@ -4,6 +4,14 @@
 
 История релизов Apple, Android, Windows и Linux. Доступность в TestFlight и публикация в App Store учитываются отдельно; текущие версии файлов для скачивания указаны в [versions.json](versions.json).
 
+## 2026-12-16 — Исправлена загрузка библиотеки ShadowQUIC при подключении в Windows
+
+Windows 2.0.89 (441)
+
+- Исправлена загрузка библиотеки ShadowQUIC при подключении в Windows.
+
+Документация: [Форматы ссылок](https://docs.smproxy.io/dev-docs/link-formats/).
+
 ## 2026-12-14 — Исправлен импорт подписок со ссылками ShadowQUIC, Snell, Sudoku и TrustTunnel в Windows и Linux
 
 Windows/Linux 2.0.88 (440)
