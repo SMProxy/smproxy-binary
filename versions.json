@@ -15,7 +15,7 @@
   "android": {
     "version": "3.0.17",
     "build": 666,
-    "play_build": 649,
+    "play_build": 660,
     "url": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-666.apk",
     "apk_url": "https://gitlab.com/api/v4/projects/85891243/packages/generic/release/v1.2.0/SMProxy-666.apk"
   },
@@ -30,8 +30,20 @@
     "url": "https://apps.apple.com/ru/app/smproxy/id6783880283?mt=12"
   },
   "tvos": {
-    "version": "3.0.83",
-    "build": 518,
+    "version": "3.0.84",
+    "build": 519,
     "url": "https://apps.apple.com/ru/app/smproxy/id6783880283"
+  },
+  "lite": {
+    "ios": {
+      "version": "1.0.12",
+      "build": 21,
+      "url": "https://apps.apple.com/ru/app/smproxy-lite/id6843180678"
+    },
+    "tvos": {
+      "version": "1.0.12",
+      "build": 21,
+      "url": "https://apps.apple.com/ru/app/smproxy-lite/id6843180678"
+    }
   }
 }
